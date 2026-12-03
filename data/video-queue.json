@@ -13,9 +13,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/compare/kajabi-vs-systeme",
     "barRows": [
-      { "name": "Kajabi Growth (15 products)", "price": 249, "color": "#E11D48", "note": "$2,988/year billed monthly" },
-      { "name": "Kajabi Basic (3 products)", "price": 179, "color": "#F59E0B", "note": "$2,148/year · hits 2,500 contact ceiling" },
-      { "name": "Systeme.io Startup (5 courses)", "price": 17, "color": "#059669", "note": "$204/year · Saves $1,944/yr vs Kajabi Basic!" }
+      {
+        "name": "Kajabi Growth (15 products)",
+        "price": 249,
+        "color": "#E11D48",
+        "note": "$2,988/year billed monthly"
+      },
+      {
+        "name": "Kajabi Basic (3 products)",
+        "price": 179,
+        "color": "#F59E0B",
+        "note": "$2,148/year · hits 2,500 contact ceiling"
+      },
+      {
+        "name": "Systeme.io Startup (5 courses)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,944/yr vs Kajabi Basic!"
+      }
     ],
     "switchReasons": [
       "Paying $179 to $249/mo before hitting consistent monthly course revenue drains your margin.",
@@ -50,9 +65,24 @@
     "winnerPartnerId": "make",
     "calculatorPath": "/compare/zapier-vs-make",
     "barRows": [
-      { "name": "Zapier Pro (10,000 tasks)", "price": 189, "color": "#E11D48", "note": "$2,268/year billed monthly" },
-      { "name": "Zapier Pro (2,000 tasks)", "price": 74, "color": "#F59E0B", "note": "$882/year · runs out fast with multi-step AI Zaps" },
-      { "name": "Make.com Core (10,000 ops)", "price": 16, "color": "#059669", "note": "$192/year · Saves $2,076/yr vs Zapier 10k!" }
+      {
+        "name": "Zapier Pro (10,000 tasks)",
+        "price": 189,
+        "color": "#E11D48",
+        "note": "$2,268/year billed monthly"
+      },
+      {
+        "name": "Zapier Pro (2,000 tasks)",
+        "price": 74,
+        "color": "#F59E0B",
+        "note": "$882/year · runs out fast with multi-step AI Zaps"
+      },
+      {
+        "name": "Make.com Core (10,000 ops)",
+        "price": 16,
+        "color": "#059669",
+        "note": "$192/year · Saves $2,076/yr vs Zapier 10k!"
+      }
     ],
     "switchReasons": [
       "Multi-step AI prompts, webhooks, and CRM syncs burn through Zapier's task tiers rapidly.",
@@ -87,9 +117,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "Teachable Growth + Mailchimp (5k)", "price": 259, "color": "#E11D48", "note": "$3,108/year combined stack" },
-      { "name": "Teachable Builder + Mailchimp (5k)", "price": 159, "color": "#F59E0B", "note": "$1,908/year · Teachable lacks full email funnels" },
-      { "name": "Systeme.io Startup (All-in-One)", "price": 17, "color": "#059669", "note": "$204/year · Saves $1,704/yr with 0% fees!" }
+      {
+        "name": "Teachable Growth + Mailchimp (5k)",
+        "price": 259,
+        "color": "#E11D48",
+        "note": "$3,108/year combined stack"
+      },
+      {
+        "name": "Teachable Builder + Mailchimp (5k)",
+        "price": 159,
+        "color": "#F59E0B",
+        "note": "$1,908/year · Teachable lacks full email funnels"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,704/yr with 0% fees!"
+      }
     ],
     "switchReasons": [
       "Teachable doesn't replace a full email marketing & funnel platform, forcing you to pay twice.",
@@ -124,9 +169,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "ActiveCampaign Plus (5,000)", "price": 149, "color": "#E11D48", "note": "$1,788/year · no native course hosting" },
-      { "name": "Mailchimp Standard (5,000)", "price": 100, "color": "#F59E0B", "note": "$1,200/year · charges for unsubscribed contacts" },
-      { "name": "Systeme.io Startup (5,000)", "price": 17, "color": "#059669", "note": "$204/year · Saves $1,584/yr vs ActiveCampaign!" }
+      {
+        "name": "ActiveCampaign Plus (5,000)",
+        "price": 149,
+        "color": "#E11D48",
+        "note": "$1,788/year · no native course hosting"
+      },
+      {
+        "name": "Mailchimp Standard (5,000)",
+        "price": 100,
+        "color": "#F59E0B",
+        "note": "$1,200/year · charges for unsubscribed contacts"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,584/yr vs ActiveCampaign!"
+      }
     ],
     "switchReasons": [
       "ActiveCampaign Plus reaches $149/mo at 5,000 contacts and $229/mo at 10,000 contacts.",
@@ -161,9 +221,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/compare/kit-vs-mailchimp",
     "barRows": [
-      { "name": "Mailchimp Standard (5,000)", "price": 100, "color": "#E11D48", "note": "$1,200/year · counts duplicates across lists" },
-      { "name": "Kit Creator (5,000)", "price": 79, "color": "#475569", "note": "$948/year · top newsletter Creator Network" },
-      { "name": "Systeme.io Startup (5,000)", "price": 17, "color": "#059669", "note": "$204/year · Saves $996/yr vs Mailchimp!" }
+      {
+        "name": "Mailchimp Standard (5,000)",
+        "price": 100,
+        "color": "#E11D48",
+        "note": "$1,200/year · counts duplicates across lists"
+      },
+      {
+        "name": "Kit Creator (5,000)",
+        "price": 79,
+        "color": "#475569",
+        "note": "$948/year · top newsletter Creator Network"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $996/yr vs Mailchimp!"
+      }
     ],
     "switchReasons": [
       "Mailchimp charges $100/mo at 5k contacts and penalizes separate audiences with duplicate billing.",
@@ -198,9 +273,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "Skool + Mailchimp (5k list)", "price": 199, "color": "#E11D48", "note": "$7,164 over 3 years combined" },
-      { "name": "Skool Alone (1 community)", "price": 99, "color": "#F59E0B", "note": "$3,564 over 3 years · per group!" },
-      { "name": "Systeme.io Startup (All-in-One)", "price": 17, "color": "#059669", "note": "$612 over 3 years · Saves $2,952+!" }
+      {
+        "name": "Skool + Mailchimp (5k list)",
+        "price": 199,
+        "color": "#E11D48",
+        "note": "$7,164 over 3 years combined"
+      },
+      {
+        "name": "Skool Alone (1 community)",
+        "price": 99,
+        "color": "#F59E0B",
+        "note": "$3,564 over 3 years · per group!"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$612 over 3 years · Saves $2,952+!"
+      }
     ],
     "switchReasons": [
       "Skool charges $99/mo per separate community — before you even add email marketing or funnels.",
@@ -235,9 +325,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/compare/clickfunnels-vs-systeme",
     "barRows": [
-      { "name": "Kajabi Growth (needed for 5k subs)", "price": 249, "color": "#E11D48", "note": "$2,988/year billed monthly" },
-      { "name": "ClickFunnels Launch (10k subs)", "price": 97, "color": "#F59E0B", "note": "$1,164/year · 3 courses max" },
-      { "name": "Systeme.io Startup (5k subs)", "price": 17, "color": "#059669", "note": "$204/year · 5 courses · 10 funnels!" }
+      {
+        "name": "Kajabi Growth (needed for 5k subs)",
+        "price": 249,
+        "color": "#E11D48",
+        "note": "$2,988/year billed monthly"
+      },
+      {
+        "name": "ClickFunnels Launch (10k subs)",
+        "price": 97,
+        "color": "#F59E0B",
+        "note": "$1,164/year · 3 courses max"
+      },
+      {
+        "name": "Systeme.io Startup (5k subs)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · 5 courses · 10 funnels!"
+      }
     ],
     "switchReasons": [
       "At 5,000 contacts, Kajabi Basic (2,500 limit) isn't enough — forcing a jump to $249/mo Growth.",
@@ -271,9 +376,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/email-pricing",
     "barRows": [
-      { "name": "Mailchimp Standard (5,000)", "price": 100, "color": "#E11D48", "note": "$1,200/yr · jumps to $135/mo at 10k" },
-      { "name": "Brevo Standard (5,000)", "price": 39, "color": "#475569", "note": "$468/yr · strong CRM & transactional emails" },
-      { "name": "Systeme.io Startup (5,000)", "price": 17, "color": "#059669", "note": "$204/yr · unlimited sends + funnels included!" }
+      {
+        "name": "Mailchimp Standard (5,000)",
+        "price": 100,
+        "color": "#E11D48",
+        "note": "$1,200/yr · jumps to $135/mo at 10k"
+      },
+      {
+        "name": "Brevo Standard (5,000)",
+        "price": 39,
+        "color": "#475569",
+        "note": "$468/yr · strong CRM & transactional emails"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/yr · unlimited sends + funnels included!"
+      }
     ],
     "switchReasons": [
       "Both Brevo ($39/mo) and Systeme.io ($17/mo) crush Mailchimp's $100/mo pricing at 5,000 contacts.",
@@ -307,9 +427,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/email-pricing",
     "barRows": [
-      { "name": "Mailchimp Standard (5,000)", "price": 100, "color": "#E11D48", "note": "$1,200/year baseline" },
-      { "name": "GetResponse Starter (5,000)", "price": 54, "color": "#F59E0B", "note": "$648/year · automation & webinars require upgrade" },
-      { "name": "Systeme.io Startup (5,000)", "price": 17, "color": "#059669", "note": "$204/year · Saves $444/yr vs GetResponse!" }
+      {
+        "name": "Mailchimp Standard (5,000)",
+        "price": 100,
+        "color": "#E11D48",
+        "note": "$1,200/year baseline"
+      },
+      {
+        "name": "GetResponse Starter (5,000)",
+        "price": 54,
+        "color": "#F59E0B",
+        "note": "$648/year · automation & webinars require upgrade"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $444/yr vs GetResponse!"
+      }
     ],
     "switchReasons": [
       "GetResponse Starter is $54/mo at 5k contacts — and locks full visual automation behind pricier tiers.",
@@ -343,9 +478,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "Leadpages + Mailchimp (5k)", "price": 149, "color": "#E11D48", "note": "$1,788/year combined bill" },
-      { "name": "Leadpages Standard Alone", "price": 49, "color": "#F59E0B", "note": "$588/year · zero email sending included" },
-      { "name": "Systeme.io Startup (All-in-One)", "price": 17, "color": "#059669", "note": "$204/year · Saves $1,584/yr!" }
+      {
+        "name": "Leadpages + Mailchimp (5k)",
+        "price": 149,
+        "color": "#E11D48",
+        "note": "$1,788/year combined bill"
+      },
+      {
+        "name": "Leadpages Standard Alone",
+        "price": 49,
+        "color": "#F59E0B",
+        "note": "$588/year · zero email sending included"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,584/yr!"
+      }
     ],
     "switchReasons": [
       "Leadpages charges $49/mo just for landing pages — you STILL have to pay separately for email marketing.",
@@ -379,9 +529,24 @@
     "winnerPartnerId": "elevenlabs",
     "calculatorPath": "/calculators/ai-automation",
     "barRows": [
-      { "name": "ElevenLabs Pro (600 min)", "price": 99, "color": "#E11D48", "note": "$0.17/min · overkill unless publishing daily long-form" },
-      { "name": "ElevenLabs Creator (121 min)", "price": 22, "color": "#059669", "note": "$0.18/min · includes 1 Pro Voice Clone!" },
-      { "name": "ElevenLabs Starter (30 min)", "price": 6, "color": "#059669", "note": "$0.20/min · commercial YouTube license included" }
+      {
+        "name": "ElevenLabs Pro (600 min)",
+        "price": 99,
+        "color": "#E11D48",
+        "note": "$0.17/min · overkill unless publishing daily long-form"
+      },
+      {
+        "name": "ElevenLabs Creator (121 min)",
+        "price": 22,
+        "color": "#059669",
+        "note": "$0.18/min · includes 1 Pro Voice Clone!"
+      },
+      {
+        "name": "ElevenLabs Starter (30 min)",
+        "price": 6,
+        "color": "#059669",
+        "note": "$0.20/min · commercial YouTube license included"
+      }
     ],
     "switchReasons": [
       "Most YouTube creators publishing 2–3 videos/week only use 30–100 voice minutes per month.",
@@ -415,9 +580,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "ClickFunnels + Mailchimp + Teachable + Zapier", "price": 329, "color": "#E11D48", "note": "$3,948/year overhead" },
-      { "name": "Kajabi Basic Alone (max 2.5k subs)", "price": 179, "color": "#F59E0B", "note": "$2,148/year overhead" },
-      { "name": "Systeme.io Startup (5k subs + 5 courses)", "price": 17, "color": "#059669", "note": "$204/year · Saves $3,744/yr!" }
+      {
+        "name": "ClickFunnels + Mailchimp + Teachable + Zapier",
+        "price": 329,
+        "color": "#E11D48",
+        "note": "$3,948/year overhead"
+      },
+      {
+        "name": "Kajabi Basic Alone (max 2.5k subs)",
+        "price": 179,
+        "color": "#F59E0B",
+        "note": "$2,148/year overhead"
+      },
+      {
+        "name": "Systeme.io Startup (5k subs + 5 courses)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $3,744/yr!"
+      }
     ],
     "switchReasons": [
       "Keep fixed monthly overhead under $20/mo so every early sale is pure profit.",
@@ -451,10 +631,30 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/email-pricing",
     "barRows": [
-      { "name": "Mailchimp Standard (10,000)", "price": 135, "color": "#E11D48", "note": "$1,620/year · strict monthly send caps" },
-      { "name": "Kit Creator (10,000)", "price": 119, "color": "#475569", "note": "$1,428/year · unlimited newsletter broadcasts" },
-      { "name": "GetResponse / Brevo (10,000)", "price": 69, "color": "#475569", "note": "$828–$948/year · email & CRM focus" },
-      { "name": "Systeme.io Webinar (10,000)", "price": 47, "color": "#059669", "note": "$564/year · Saves $1,056/yr vs Mailchimp!" }
+      {
+        "name": "Mailchimp Standard (10,000)",
+        "price": 135,
+        "color": "#E11D48",
+        "note": "$1,620/year · strict monthly send caps"
+      },
+      {
+        "name": "Kit Creator (10,000)",
+        "price": 119,
+        "color": "#475569",
+        "note": "$1,428/year · unlimited newsletter broadcasts"
+      },
+      {
+        "name": "GetResponse / Brevo (10,000)",
+        "price": 69,
+        "color": "#475569",
+        "note": "$828–$948/year · email & CRM focus"
+      },
+      {
+        "name": "Systeme.io Webinar (10,000)",
+        "price": 47,
+        "color": "#059669",
+        "note": "$564/year · Saves $1,056/yr vs Mailchimp!"
+      }
     ],
     "switchReasons": [
       "At 10,000 subscribers, email costs escalate past $1,400–$1,600/yr on Mailchimp and Kit.",
@@ -488,9 +688,24 @@
     "winnerPartnerId": "systeme",
     "calculatorPath": "/calculators/stack-saver",
     "barRows": [
-      { "name": "Thinkific Basic + Mailchimp (5k)", "price": 149, "color": "#E11D48", "note": "$1,788/year combined stack" },
-      { "name": "Thinkific Basic Alone", "price": 49, "color": "#F59E0B", "note": "$588/year · requires separate email platform" },
-      { "name": "Systeme.io Startup (All-in-One)", "price": 17, "color": "#059669", "note": "$204/year · Saves $1,584/yr!" }
+      {
+        "name": "Thinkific Basic + Mailchimp (5k)",
+        "price": 149,
+        "color": "#E11D48",
+        "note": "$1,788/year combined stack"
+      },
+      {
+        "name": "Thinkific Basic Alone",
+        "price": 49,
+        "color": "#F59E0B",
+        "note": "$588/year · requires separate email platform"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,584/yr!"
+      }
     ],
     "switchReasons": [
       "Thinkific Basic ($49/mo) doesn't include full email automation or sales funnels, adding a second $79–$100/mo bill.",
@@ -509,5 +724,827 @@
       "systeme io review 2026"
     ],
     "voiceover": "Thinkific Basic looks affordable at forty nine dollars a month — until you try to build a sales funnel and grow a five thousand person email list. Because Thinkific is strictly a course learning management system, you still end up paying separately for an email marketing tool like Mailchimp at one hundred dollars a month or Kit at seventy nine dollars a month, plus Zapier to wire everything together. That pushes your true monthly stack to one hundred forty nine dollars, or nearly one thousand eight hundred dollars a year. Inside our free StackCut calculator, compare that against Systeme dot io Startup: seventeen dollars a month covers up to five courses, five thousand email subscribers, unlimited email sends, ten sales funnels, and zero percent transaction fees. You save over one thousand five hundred eighty dollars every year while cutting three logins down to one. Stay on Thinkific if you sell B2B corporate compliance training that requires graded certificates and advanced LMS quizzes. Switch to Systeme dot io if you are a solo creator selling courses, coaching, or templates who wants funnels and email built right in. Test your exact numbers free using the link below."
+  },
+  {
+    "id": "gumroad-vs-systeme-2026",
+    "ytTitle": "Gumroad 10% Fee vs Systeme.io 0% Fee: Real Creator Profit Math (2026)",
+    "thumbTopBadge": "10% FEE VS 0% FEE (2026)",
+    "contextLabel": "$3,000/Month Digital Product Sales",
+    "competitorName": "Gumroad (10% Fee)",
+    "competitorMonthlyUsd": 300,
+    "competitorNote": "Takes 10% of EVERY sale forever",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "0% platform fee · flat $17/mo",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "Gumroad at $3,000/mo sales (10% cut)",
+        "price": 300,
+        "color": "#E11D48",
+        "note": "$3,600/year lost to platform fees alone!"
+      },
+      {
+        "name": "Gumroad at $1,000/mo sales (10% cut)",
+        "price": 100,
+        "color": "#F59E0B",
+        "note": "$1,200/year lost before Stripe/PayPal fees"
+      },
+      {
+        "name": "Systeme.io Startup (0% platform fee)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year flat · Save $3,396/yr at $3k/mo!"
+      }
+    ],
+    "switchReasons": [
+      "Gumroad takes a flat 10% platform fee on every single digital product sale (plus payment processing).",
+      "At just $1,000/mo in sales, Gumroad costs $100/mo vs Systeme.io Free ($0) or Startup ($17/mo).",
+      "Systeme.io includes 1-click upsells, order bumps, and 5,000 email contacts with 0% fees."
+    ],
+    "stayReasons": [
+      "You rely purely on Gumroad Discover marketplace traffic for your very first $100 in sales.",
+      "You want Gumroad to act as Merchant of Record for global sales tax without setting up Stripe."
+    ],
+    "tags": [
+      "gumroad vs systeme io",
+      "gumroad 10 percent fee",
+      "gumroad alternative 2026",
+      "sell digital products 0 fee",
+      "creator profit math"
+    ],
+    "voiceover": "Gumroad feels free when you upload your first ebook or template — until you actually start making real sales. Because Gumroad takes a flat ten percent platform fee out of every single order, your software cost skyrockets the moment your product takes off. At just one thousand dollars a month in digital sales, Gumroad quietly keeps one hundred dollars every month, or one thousand two hundred dollars a year. Scale up to three thousand dollars a month in sales and Gumroad takes three hundred dollars every month — three thousand six hundred dollars per year in platform fees alone. Now compare that inside our StackCut 2026 audit against Systeme dot io. Systeme dot io charges zero percent platform transaction fees on every single plan, including the zero dollar Forever Free tier under two thousand contacts and the seventeen dollar Startup plan for up to five thousand contacts. At three thousand dollars a month in sales, moving your checkout pages to Systeme dot io saves you three thousand three hundred ninety six dollars every single year — plus unlocks order bumps and one click upsells. Stay on Gumroad only if you depend on Gumroad Discover marketplace search or want them as Merchant of Record for global VAT. Otherwise, keep one hundred percent of your product margin and run your numbers in our free calculator linked below."
+  },
+  {
+    "id": "stan-store-vs-systeme-2026",
+    "ytTitle": "Stan Store ($29–$99/mo) vs Systeme.io ($0–$17/mo): Real Creator Math",
+    "thumbTopBadge": "LINK-IN-BIO STORE COST (2026)",
+    "contextLabel": "Creator Store + Email Funnels",
+    "competitorName": "Stan Store Creator Pro",
+    "competitorMonthlyUsd": 99,
+    "competitorNote": "$1,188/yr for upsells & email flows",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · upsells + 5k email subs",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "Stan Store Creator Pro",
+        "price": 99,
+        "color": "#E11D48",
+        "note": "$1,188/year · needed for email flows & upsells"
+      },
+      {
+        "name": "Stan Store Creator ($29) + Mailchimp",
+        "price": 129,
+        "color": "#F59E0B",
+        "note": "$1,548/year if adding 5k email contacts"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $984/yr vs Stan Pro!"
+      }
+    ],
+    "switchReasons": [
+      "Stan Store locks email flows, order bumps, and affiliate tools behind the $99/mo Creator Pro plan.",
+      "Systeme.io gives you full funnels, upsells, courses, and email automation starting at $0–$17/mo.",
+      "No mobile-only template ceiling — build full desktop + mobile landing pages on your own domain."
+    ],
+    "stayReasons": [
+      "You strictly want a 5-minute TikTok link-in-bio storefront and never plan to build full landing pages.",
+      "You already earn $5k+/month directly from TikTok bio links and love Stan mobile checkout."
+    ],
+    "tags": [
+      "stan store vs systeme io",
+      "stan store pricing 2026",
+      "stan store alternative",
+      "free link in bio store",
+      "creator store comparison"
+    ],
+    "voiceover": "Stan Store is everywhere on TikTok and Instagram, starting at twenty nine dollars a month. What most creators miss is that the twenty nine dollar plan leaves out email flows, upsells, and payment plans — forcing serious creators onto Stan Store Creator Pro at ninety nine dollars every single month, or one thousand one hundred eighty eight dollars per year. Compare that against Systeme dot io inside our 2026 StackCut breakdown. On Systeme dot io, you can launch link in bio checkout pages, digital downloads, one click upsells, courses, and automated email sequences on the zero dollar Forever Free tier up to two thousand contacts, or seventeen dollars a month for five thousand contacts and ten full funnels. That saves nine hundred eighty four dollars every year compared to Stan Store Pro while letting you scale to full custom domain sales pages instead of being boxed into one mobile bio layout. Stay on Stan Store if you only want a five minute mobile bio widget and do not mind ninety nine dollars a month. Switch to Systeme dot io if you want full funnels, email marketing, and zero percent fees under twenty dollars a month. Run your own stack numbers in the free calculator linked below."
+  },
+  {
+    "id": "gohighlevel-vs-systeme-2026",
+    "ytTitle": "GoHighLevel ($97/mo) vs Systeme.io ($0–$17/mo) for Solo Creators (2026)",
+    "thumbTopBadge": "SOLO CREATOR COST (2026)",
+    "contextLabel": "Solo Funnel + Email + Course Setup",
+    "competitorName": "GoHighLevel Starter",
+    "competitorMonthlyUsd": 97,
+    "competitorNote": "$1,164/yr + extra SMS/email fees",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · unlimited email included",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "GoHighLevel Unlimited (Agency)",
+        "price": 297,
+        "color": "#E11D48",
+        "note": "$3,564/year + pay-per-email/SMS usage fees"
+      },
+      {
+        "name": "GoHighLevel Starter (Solo)",
+        "price": 97,
+        "color": "#F59E0B",
+        "note": "$1,164/year + Mailgun/Twilio usage fees"
+      },
+      {
+        "name": "Systeme.io Startup (Solo Creator)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · unlimited email · Save $960+/yr!"
+      }
+    ],
+    "switchReasons": [
+      "GoHighLevel Starter costs $97/mo PLUS extra pay-as-you-go charges for email sending and SMS.",
+      "HighLevel has a steep agency-CRM learning curve that overwhelms solo course & digital sellers.",
+      "Systeme.io includes unlimited email sends, funnels, and courses for $0–$17/mo with zero surprise bills."
+    ],
+    "stayReasons": [
+      "You run a local-business marketing agency reselling white-label SaaS sub-accounts to dentists or gyms.",
+      "You heavily rely on automated 2-way SMS texting, missed-call text-back, and local CRM pipelines."
+    ],
+    "tags": [
+      "gohighlevel vs systeme io",
+      "gohighlevel pricing 2026",
+      "gohighlevel alternative for beginners",
+      "best solo creator platform",
+      "systeme io vs highlevel"
+    ],
+    "voiceover": "GoHighLevel is an incredible agency platform — which is exactly why thousands of solo creators accidentally overpay for it in 2026. GoHighLevel Starter begins at ninety seven dollars every month, or one thousand one hundred sixty four dollars a year, and on top of that you still pay separate usage fees for email delivery and SMS texting. Unless you are reselling white label client sub accounts to local businesses, ninety percent of HighLevel sits unused while eating your monthly profit. Compare that inside StackCut against Systeme dot io Startup: seventeen dollars a month — just two hundred four dollars a year — includes unlimited email sends with zero per email surcharges, ten sales funnels, five hosted courses, and a clean dashboard beginners learn in thirty minutes. That saves at least nine hundred sixty dollars every year versus GoHighLevel Starter. Stay on GoHighLevel if you run a local marketing agency needing two way SMS and white label client sub accounts. Switch to Systeme dot io if you are a solo creator, coach, or affiliate who wants fast funnels and email marketing without agency overhead. Audit your real 2026 stack in our free calculator linked below."
+  },
+  {
+    "id": "kartra-vs-systeme-2026",
+    "ytTitle": "Kartra ($119/mo) vs Systeme.io ($17/mo): Real 2026 Funnel Cost Audit",
+    "thumbTopBadge": "KARTRA VS SYSTEME.IO (2026)",
+    "contextLabel": "2,500–5,000 Contacts + Funnels",
+    "competitorName": "Kartra Starter",
+    "competitorMonthlyUsd": 119,
+    "competitorNote": "$1,428/yr · capped at 2,500 leads",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · 5,000 leads · Save $1,224/yr",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "Kartra Growth (12,500 leads)",
+        "price": 229,
+        "color": "#E11D48",
+        "note": "$2,748/year billed monthly"
+      },
+      {
+        "name": "Kartra Starter (2,500 leads max)",
+        "price": 119,
+        "color": "#F59E0B",
+        "note": "$1,428/year · hits ceiling at 2,500 contacts"
+      },
+      {
+        "name": "Systeme.io Startup (5,000 leads)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · double the contacts, Save $1,224/yr!"
+      }
+    ],
+    "switchReasons": [
+      "Kartra Starter costs $119/mo and caps you at 2,500 contacts before forcing a $229/mo upgrade.",
+      "Systeme.io Startup gives you double the contacts (5,000) for $17/mo — 86% cheaper.",
+      "Includes built-in affiliate management, courses, funnels, and 0% transaction fees."
+    ],
+    "stayReasons": [
+      "You heavily rely on Kartra native video hosting with built-in timed call-to-action overlays.",
+      "Your team already uses Kartra Helpdesk ticketing and native appointment calendars daily."
+    ],
+    "tags": [
+      "kartra vs systeme io",
+      "kartra pricing 2026",
+      "kartra alternative",
+      "cheapest funnel builder 2026",
+      "all in one marketing tool"
+    ],
+    "voiceover": "Kartra has long been marketed as an all in one replacement for stacked tools, but its 2026 pricing has climbed sharply. Kartra Starter now costs one hundred nineteen dollars a month — one thousand four hundred twenty eight dollars a year — and caps you at just two thousand five hundred contacts. The moment your list passes two thousand five hundred leads, Kartra Growth jumps to two hundred twenty nine dollars a month, nearly two thousand seven hundred fifty dollars a year. Now look at Systeme dot io Startup in our StackCut comparison: you get double the contact limit at five thousand contacts, unlimited email sends, ten funnels, five courses, and built in affiliate management for seventeen dollars a month — just two hundred four dollars a year. That saves one thousand two hundred twenty four dollars every single year against Kartra Starter, or over three thousand six hundred dollars across three years. Stay on Kartra if you rely heavily on their native video player overlays and helpdesk ticketing system. Switch to Systeme dot io if you want all in one funnels, courses, and email without paying over one hundred dollars every month. Test your own list size free using our calculator linked below."
+  },
+  {
+    "id": "podia-vs-systeme-2026",
+    "ytTitle": "Podia vs Systeme.io Real Cost in 2026 (Transaction Fees + Email Math)",
+    "thumbTopBadge": "PODIA VS SYSTEME.IO (2026)",
+    "contextLabel": "5,000 Email Subs + Courses",
+    "competitorName": "Podia Mover + Email",
+    "competitorMonthlyUsd": 97,
+    "competitorNote": "$39 Mover (5% fee) + $58 Email 5k",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$17/mo · 0% fee · 5,000 email subs",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "Podia Shaker + Email (5,000 subs)",
+        "price": 147,
+        "color": "#E11D48",
+        "note": "$89 Shaker + $58 Email add-on = $1,764/yr"
+      },
+      {
+        "name": "Podia Mover + Email (5k + 5% fee)",
+        "price": 97,
+        "color": "#F59E0B",
+        "note": "$39 Mover + $58 Email + 5% cut of sales!"
+      },
+      {
+        "name": "Systeme.io Startup (0% fee + 5k)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year total · Saves $960 to $1,560/yr!"
+      }
+    ],
+    "switchReasons": [
+      "Podia Mover charges 5% transaction fees AND makes you pay extra for Podia Email past 100 subscribers.",
+      "To get 0% fees and 5,000 email subscribers on Podia Shaker costs ~$147/mo ($1,764/yr).",
+      "Systeme.io Startup includes 0% fees, 5,000 contacts, 5 courses, and 10 funnels for $17/mo flat."
+    ],
+    "stayReasons": [
+      "You love Podia ultra-minimalist storefront design and have under 100 email subscribers.",
+      "You already host your digital downloads and community on Podia and prefer not to migrate."
+    ],
+    "tags": [
+      "podia vs systeme io",
+      "podia pricing 2026",
+      "podia email cost",
+      "podia alternative 2026",
+      "best digital product platform"
+    ],
+    "voiceover": "Podia looks budget friendly on the surface at thirty nine dollars a month for the Mover plan — until you read two crucial lines of fine print in 2026. First, Podia Mover takes a five percent transaction fee on every sale unless you upgrade to Shaker at eighty nine dollars a month. Second, Podia Email is billed separately as an add on once you pass just one hundred subscribers — adding roughly fifty eight dollars a month at five thousand subscribers. Put those together and a five thousand subscriber creator on Podia Shaker pays around one hundred forty seven dollars a month, or one thousand seven hundred sixty four dollars a year. Now compare Systeme dot io Startup inside StackCut: seventeen dollars a month flat gives you five thousand email subscribers, unlimited sends, five hosted courses, ten sales funnels, and zero percent transaction fees right from the free tier. That saves up to one thousand five hundred sixty dollars every single year. Stay on Podia if you have a tiny email list and love its minimalist storefront. Switch to Systeme dot io if you want zero transaction fees and built in email marketing under twenty dollars a month. Run your exact numbers in our free calculator linked below."
+  },
+  {
+    "id": "samcart-vs-systeme-2026",
+    "ytTitle": "SamCart ($79/mo) vs Systeme.io ($0–$17/mo): Checkout Page Cost Audit",
+    "thumbTopBadge": "CHECKOUT BUILDER COST (2026)",
+    "contextLabel": "Checkout Pages + Upsells + Email",
+    "competitorName": "SamCart Launch + Email",
+    "competitorMonthlyUsd": 179,
+    "competitorNote": "$79 SamCart + $100 Mailchimp (5k)",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$17/mo · Checkouts + Upsells + Email",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "SamCart Grow + Mailchimp (5k)",
+        "price": 259,
+        "color": "#E11D48",
+        "note": "$159 Grow + $100 Email = $3,108/yr"
+      },
+      {
+        "name": "SamCart Launch + Mailchimp (5k)",
+        "price": 179,
+        "color": "#F59E0B",
+        "note": "$79 Launch + $100 Email = $2,148/yr"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,944+/yr!"
+      }
+    ],
+    "switchReasons": [
+      "SamCart is strictly a checkout tool ($79–$159/mo) — you still need separate email marketing and funnel tools.",
+      "Systeme.io includes 1-click upsells, order bumps, A/B tests, courses & 5k email contacts for $17/mo.",
+      "Zero extra Zapier connectors required to tag buyers and trigger post-purchase emails."
+    ],
+    "stayReasons": [
+      "You process $50k+/month and specifically want SamCart Slide Checkout split-testing features.",
+      "You already integrate SamCart deeply with an external enterprise CRM and fulfillment stack."
+    ],
+    "tags": [
+      "samcart vs systeme io",
+      "samcart pricing 2026",
+      "samcart alternative",
+      "best checkout page builder",
+      "1 click upsell software"
+    ],
+    "voiceover": "SamCart built its reputation on high converting checkout pages, order bumps, and one click upsells — but in 2026 SamCart starts at seventy nine dollars a month and jumps to one hundred fifty nine dollars a month on the Grow plan just to unlock full upsells and subscription saver tools. And because SamCart is not an email marketing platform, pairing it with Mailchimp for five thousand contacts pushes your real monthly stack to between one hundred seventy nine and two hundred fifty nine dollars every single month. Compare that inside our StackCut calculator against Systeme dot io Startup: for seventeen dollars a month — two hundred four dollars a year — you get customizable checkout pages, order bumps, one click upsells, AB split testing, five hosted courses, and five thousand email subscribers all natively connected with zero percent platform fees. That saves nearly two thousand dollars every single year. Stay on SamCart if you already process fifty thousand dollars a month and want specialized checkout analytics. Switch to Systeme dot io if you want order bumps, upsells, and email automation in one affordable dashboard. Try the free 2026 calculator linked below."
+  },
+  {
+    "id": "beehiiv-vs-kit-vs-systeme-2026",
+    "ytTitle": "Beehiiv vs Kit vs Systeme.io: 2026 Pricing at 5,000 Subscribers",
+    "thumbTopBadge": "NEWSLETTER STACK (5K SUBS)",
+    "contextLabel": "5,000 Subscribers · 2026 Rates",
+    "competitorName": "Kit Creator (5,000)",
+    "competitorMonthlyUsd": 79,
+    "competitorNote": "$948/yr · email newsletter focus",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · funnels & courses included",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "Kit (ConvertKit) Creator (5,000)",
+        "price": 79,
+        "color": "#475569",
+        "note": "$948/yr · Creator Network & visual automations"
+      },
+      {
+        "name": "Beehiiv Scale (up to 10,000)",
+        "price": 43,
+        "color": "#F59E0B",
+        "note": "$516/yr · Ad Network & newsletter boosts"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/yr · Best if you sell courses & funnels!"
+      }
+    ],
+    "switchReasons": [
+      "If you monetize via your own courses, coaching, or affiliate funnels, Systeme.io is $17/mo vs Kit $79/mo.",
+      "Systeme.io saves $744/yr vs Kit and $312/yr vs Beehiiv Scale while adding full sales funnels.",
+      "Start completely free up to 2,000 subscribers with automations unlocked."
+    ],
+    "stayReasons": [
+      "Choose Beehiiv if you monetize strictly through newsletter sponsorships, Boosts, and ad networks.",
+      "Choose Kit if you rely heavily on Kit Creator Network cross-recommendations and paid newsletters."
+    ],
+    "tags": [
+      "beehiiv vs kit vs systeme io",
+      "beehiiv pricing 2026",
+      "best newsletter platform 2026",
+      "convertkit vs beehiiv",
+      "email marketing cost 5000"
+    ],
+    "voiceover": "If you are growing a five thousand subscriber newsletter in 2026, three platforms stand out: Beehiiv, Kit, and Systeme dot io. Here is the honest math from our StackCut email pricing calculator. Kit Creator at five thousand subscribers runs seventy nine dollars a month, or nine hundred forty eight dollars a year, and excels at plain text creator automations plus cross promotions. Beehiiv Scale runs roughly forty three to forty nine dollars a month depending on billing cycle and shines if your goal is monetizing through Beehiiv ad network sponsors and paid Boosts. Now look at Systeme dot io Startup: seventeen dollars a month — just two hundred four dollars a year — gives you five thousand contacts, unlimited email sends, ten sales funnels, and five hosted courses with zero transaction fees. The decision rule is crystal clear: choose Beehiiv if you are building a pure media newsletter funded by ad sponsors; choose Kit if you live inside the Creator Network; and choose Systeme dot io if your newsletter sells your own digital products, courses, or affiliate offers at maximum profit margin. Compare all five email platforms live using our free slider linked below."
+  },
+  {
+    "id": "mailerlite-vs-systeme-2026",
+    "ytTitle": "MailerLite vs Systeme.io Real Cost at 5K & 10K Subscribers (2026)",
+    "thumbTopBadge": "MAILERLITE VS SYSTEME (2026)",
+    "contextLabel": "5,000 to 10,000 Subscribers",
+    "competitorName": "MailerLite Growing (5k)",
+    "competitorMonthlyUsd": 39,
+    "competitorNote": "$468/yr @ 5k · $73/mo @ 10k",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr @ 5k · + courses & funnels",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "MailerLite Advanced (5,000)",
+        "price": 54,
+        "color": "#E11D48",
+        "note": "$648/year · needed for promo popups & multiple triggers"
+      },
+      {
+        "name": "MailerLite Growing Business (5,000)",
+        "price": 39,
+        "color": "#F59E0B",
+        "note": "$468/year · no native course hosting"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $264–$444/yr + courses included!"
+      }
+    ],
+    "switchReasons": [
+      "MailerLite tightened its free plan down to 500 subscribers, while Systeme.io offers 2,000 free forever.",
+      "At 5,000 subscribers, Systeme.io Startup ($17/mo) is less than half the cost of MailerLite ($39–$54/mo).",
+      "Systeme.io includes full multi-step sales funnels, upsells, and 5 hosted courses natively."
+    ],
+    "stayReasons": [
+      "You love MailerLite drag-and-drop visual newsletter designer for graphic blog digests.",
+      "You run a WooCommerce or Shopify store strictly wanting clean graphic product email blocks."
+    ],
+    "tags": [
+      "mailerlite vs systeme io",
+      "mailerlite pricing 2026",
+      "mailerlite alternative",
+      "cheapest email tool 2026",
+      "email marketing 5000 subscribers"
+    ],
+    "voiceover": "MailerLite used to be the undisputed budget king of email marketing, but after shrinking its free tier and raising mid tier prices, how does it compare against Systeme dot io in 2026? At five thousand subscribers, MailerLite Growing Business runs thirty nine dollars a month, and MailerLite Advanced jumps to fifty four dollars a month — four hundred sixty eight to six hundred forty eight dollars per year, without course hosting or multi step upsell funnels. Scale up to ten thousand subscribers and MailerLite climbs to seventy three dollars a month. Compare that side by side in StackCut against Systeme dot io: you get two thousand subscribers completely free forever, five thousand subscribers plus ten sales funnels and five courses for just seventeen dollars a month on Startup, and ten thousand subscribers for forty seven dollars a month on Webinar. Even against budget friendly MailerLite, Systeme dot io cuts your annual bill by more than half while replacing separate course and checkout tools. Stay on MailerLite if you love its visual graphic newsletter templates for a blog or Shopify shop; switch to Systeme dot io if you want funnels, courses, and email in one lean bill. Try our free 2026 slider linked below."
+  },
+  {
+    "id": "flodesk-vs-systeme-2026",
+    "ytTitle": "Flodesk vs Systeme.io Pricing in 2026: Which Saves Creators More?",
+    "thumbTopBadge": "FLODESK VS SYSTEME (2026)",
+    "contextLabel": "Email + Checkout + Courses",
+    "competitorName": "Flodesk Email + Checkout",
+    "competitorMonthlyUsd": 64,
+    "competitorNote": "$38 Email + $26 Checkout add-on",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$17/mo · Email + Checkout + Courses",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "Flodesk Email + Checkout Bundle",
+        "price": 64,
+        "color": "#E11D48",
+        "note": "$768/year · still no native course hosting"
+      },
+      {
+        "name": "Flodesk Email Only",
+        "price": 38,
+        "color": "#F59E0B",
+        "note": "$456/year · zero free tier after trial"
+      },
+      {
+        "name": "Systeme.io Startup (5,000 subs)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $564/yr vs Flodesk Bundle!"
+      }
+    ],
+    "switchReasons": [
+      "Flodesk has no forever free plan — you pay $38/mo immediately even with 50 subscribers, or $64/mo with Checkout.",
+      "Systeme.io is $0 free up to 2,000 contacts and $17/mo up to 5,000 contacts with courses & funnels included.",
+      "Systeme.io includes deeper tag-based automation rules, AB testing, and affiliate management."
+    ],
+    "stayReasons": [
+      "You have 15,000+ subscribers and want flat-rate magazine-style aesthetic emails above everything else.",
+      "You are a wedding photographer or boutique studio prioritizing Flodesk typography layouts."
+    ],
+    "tags": [
+      "flodesk vs systeme io",
+      "flodesk pricing 2026",
+      "flodesk alternative",
+      "free email marketing 2000 subscribers",
+      "creator email tools"
+    ],
+    "voiceover": "Flodesk is famous for gorgeous, minimalist emails — and flat pricing starting at thirty eight dollars a month, or sixty four dollars a month if you add Flodesk Checkout. That makes sense once you have twenty thousand subscribers, but for creators under five thousand subscribers, paying thirty eight to sixty four dollars from day one adds up to seven hundred sixty eight dollars a year, and still leaves out course hosting and advanced funnel automation. Compare that inside StackCut against Systeme dot io. Under two thousand subscribers, Systeme dot io is completely free at zero dollars a month — saving you four hundred fifty six to seven hundred sixty eight dollars in your first year alone. Between two thousand and five thousand subscribers, Systeme dot io Startup is just seventeen dollars a month — saving five hundred sixty four dollars a year compared to Flodesk Email plus Checkout while including five hosted courses and ten multi step funnels. Stay on Flodesk if you already have a huge list above fifteen thousand contacts and care purely about magazine style visual newsletters. Switch to Systeme dot io if you want zero upfront cost under two thousand subs and full sales funnels. Run your exact list size on our free calculator below."
+  },
+  {
+    "id": "aweber-vs-systeme-2026",
+    "ytTitle": "AWeber vs Systeme.io Real Cost at 5,000 Subscribers (2026 Breakdown)",
+    "thumbTopBadge": "AWEBER VS SYSTEME (2026)",
+    "contextLabel": "5,000 Contacts · Email & Funnels",
+    "competitorName": "AWeber Plus (5,000)",
+    "competitorMonthlyUsd": 70,
+    "competitorNote": "$840/yr · legacy interface & limits",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · 4x cheaper + funnels",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "AWeber Unlimited / Plus (5,000)",
+        "price": 70,
+        "color": "#E11D48",
+        "note": "$840/year · counts unsubscribed contacts too!"
+      },
+      {
+        "name": "AWeber Lite (5,000)",
+        "price": 50,
+        "color": "#F59E0B",
+        "note": "$600/year · limited segments & 1 list"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $636/yr vs AWeber Plus!"
+      }
+    ],
+    "switchReasons": [
+      "AWeber still charges for unsubscribed contacts unless manually deleted, quietly inflating bills.",
+      "At 5,000 contacts, AWeber Plus costs ~$70/mo ($840/yr) while Systeme.io Startup is $17/mo ($204/yr).",
+      "Systeme.io replaces separate landing page and course tools in one clean modern interface."
+    ],
+    "stayReasons": [
+      "You already have a 10-year legacy affiliate autoresponder sequence on AWeber that converts daily.",
+      "You specifically want AWeber live phone support included on higher plans."
+    ],
+    "tags": [
+      "aweber vs systeme io",
+      "aweber pricing 2026",
+      "aweber alternative",
+      "affiliate email marketing 2026",
+      "cheapest autoresponder"
+    ],
+    "voiceover": "AWeber has been a favorite of online marketers for decades, but in 2026 its pricing is steep for what you get. At five thousand contacts, AWeber Plus climbs to around seventy dollars a month — eight hundred forty dollars a year — and just like Mailchimp, AWeber counts unsubscribed contacts toward your bill unless you periodically purge them. Even the restricted AWeber Lite plan runs fifty dollars a month at five thousand contacts. Now compare Systeme dot io Startup in our StackCut calculator: seventeen dollars a month — two hundred four dollars per year — gives you five thousand contacts, unlimited email broadcasts, automated sequences, ten sales funnels, and five hosted courses with zero transaction fees. Switching saves six hundred thirty six dollars every year, or nearly two thousand dollars across three years. Stay on AWeber if you have a ten year legacy funnel already generating daily sales and want phone support. Switch to Systeme dot io if you are building fresh affiliate or creator funnels and want modern all in one tools at one quarter of the price. Check your exact contact tier on our free calculator linked below."
+  },
+  {
+    "id": "constant-contact-vs-systeme-2026",
+    "ytTitle": "Constant Contact vs Systeme.io Real Cost Audit (Save $1,000+/Year)",
+    "thumbTopBadge": "CONSTANT CONTACT COST (2026)",
+    "contextLabel": "5,000 Contacts · Small Business",
+    "competitorName": "Constant Contact Standard",
+    "competitorMonthlyUsd": 105,
+    "competitorNote": "$1,260/yr · email-only small biz tool",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · Saves $1,056/year",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "Constant Contact Premium (5,000)",
+        "price": 160,
+        "color": "#E11D48",
+        "note": "$1,920/year billed monthly"
+      },
+      {
+        "name": "Constant Contact Standard (5,000)",
+        "price": 105,
+        "color": "#F59E0B",
+        "note": "$1,260/year · no native sales funnels or courses"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · Saves $1,056/yr vs Standard!"
+      }
+    ],
+    "switchReasons": [
+      "Constant Contact has no free tier and climbs past $105–$160/mo at 5,000 contacts.",
+      "Systeme.io covers 5,000 contacts with unlimited sends plus landing pages & checkouts for $17/mo.",
+      "Simple CSV export from Constant Contact moves your active list over in 5 minutes."
+    ],
+    "stayReasons": [
+      "You run a local nonprofit or brick-and-mortar event venue using Constant Contact event RSVP & print mail.",
+      "Your local staff prefers phone-based onboarding support from Constant Contact."
+    ],
+    "tags": [
+      "constant contact vs systeme io",
+      "constant contact pricing 2026",
+      "constant contact alternative",
+      "small business email cost",
+      "save money on email marketing"
+    ],
+    "voiceover": "Thousands of small businesses still pay over one hundred dollars a month to Constant Contact out of habit. In 2026, Constant Contact has no free plan, and once your audience reaches five thousand contacts, the Standard plan hits roughly one hundred five dollars a month — one thousand two hundred sixty dollars a year — while the Premium plan jumps to one hundred sixty dollars a month for basic multi step automations. Plug five thousand contacts into our StackCut calculator and compare it to Systeme dot io Startup: seventeen dollars a month — just two hundred four dollars per year — includes five thousand contacts, unlimited email sending, automated drip campaigns, ten landing page funnels, and digital checkout pages. That puts over one thousand dollars back into your business every single year. Stay on Constant Contact if you run a local nonprofit relying on their event RSVP management and phone support. Switch to Systeme dot io if you want modern lead capture pages, automated email marketing, and eighty four percent lower monthly bills. Compare your exact list size free using our calculator linked below."
+  },
+  {
+    "id": "hubspot-vs-systeme-2026",
+    "ytTitle": "HubSpot Marketing Hub vs Systeme.io: Why Small Creators Overpay in 2026",
+    "thumbTopBadge": "HUBSPOT REAL COST (2026)",
+    "contextLabel": "5,000 Marketing Contacts",
+    "competitorName": "HubSpot Starter (5k)",
+    "competitorMonthlyUsd": 100,
+    "competitorNote": "Starter $100/mo · Pro jumps to $890/mo!",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$17/mo · zero surprise $890 cliff",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "HubSpot Marketing Pro (2,000+)",
+        "price": 890,
+        "color": "#E11D48",
+        "note": "$10,680/year + $3,000 mandatory onboarding!"
+      },
+      {
+        "name": "HubSpot Marketing Starter (5,000)",
+        "price": 100,
+        "color": "#F59E0B",
+        "note": "$1,200/year · strips out real automation"
+      },
+      {
+        "name": "Systeme.io Startup (5,000)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · full workflows + funnels!"
+      }
+    ],
+    "switchReasons": [
+      "HubSpot lures startups with a free CRM, then hits a brutal $890/mo cliff the moment you want true workflows.",
+      "Even HubSpot Marketing Starter scales rapidly as marketing contacts pass 1,000 to 5,000.",
+      "Systeme.io keeps solo founders at $0–$17/mo with full automation rules, funnels, and courses."
+    ],
+    "stayReasons": [
+      "You are a VC-funded B2B SaaS company with 10+ sales reps living inside HubSpot Enterprise CRM.",
+      "Your enterprise revenue operations depend on HubSpot multi-touch attribution and Salesforce sync."
+    ],
+    "tags": [
+      "hubspot vs systeme io",
+      "hubspot pricing trap 2026",
+      "hubspot alternative for small business",
+      "cheapest marketing automation",
+      "saas cost calculator"
+    ],
+    "voiceover": "HubSpot has the most famous pricing cliff in software. You start on the free CRM, upgrade to Marketing Starter for twenty dollars a month, and scale up to around one hundred dollars a month at five thousand marketing contacts — only to discover that true multi step automation workflows require HubSpot Marketing Professional at eight hundred ninety dollars every single month plus a mandatory three thousand dollar onboarding fee. That is over thirteen thousand dollars in year one. For a solo creator, coach, or lean small business, that pricing makes zero sense. Look at Systeme dot io Startup inside our StackCut calculator: seventeen dollars a month — two hundred four dollars a year — includes five thousand contacts, full visual workflow rules, automated email sequences, ten funnels, and five hosted courses with zero onboarding fees and zero cliff jumps. Stay on HubSpot only if you are a funded B2B sales organization with multiple account executives. If you are a solo founder or creator, keep thousands in your bank account and audit your real stack on our free calculator linked below."
+  },
+  {
+    "id": "unbounce-vs-systeme-2026",
+    "ytTitle": "Unbounce ($99/mo) vs Systeme.io ($17/mo): Landing Page Cost Audit (2026)",
+    "thumbTopBadge": "LANDING PAGE COST (2026)",
+    "contextLabel": "Landing Pages + Email Follow-Up",
+    "competitorName": "Unbounce Build",
+    "competitorMonthlyUsd": 99,
+    "competitorNote": "$1,188/yr · pages only (no email)",
+    "winnerName": "Systeme.io Startup",
+    "winnerMonthlyUsd": 17,
+    "winnerNote": "$204/yr · pages + 5k email + upsells",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/stack-saver",
+    "barRows": [
+      {
+        "name": "Unbounce Build + Mailchimp (5k)",
+        "price": 199,
+        "color": "#E11D48",
+        "note": "$2,388/year combined stack"
+      },
+      {
+        "name": "Unbounce Build Alone",
+        "price": 99,
+        "color": "#F59E0B",
+        "note": "$1,188/year · 20k visitor cap, zero email"
+      },
+      {
+        "name": "Systeme.io Startup (All-in-One)",
+        "price": 17,
+        "color": "#059669",
+        "note": "$204/year · unlimited traffic + 5k email!"
+      }
+    ],
+    "switchReasons": [
+      "Unbounce charges $99/mo just for landing pages capped at 20,000 monthly visitors — with zero email included.",
+      "Adding email marketing pushes an Unbounce setup to $199/mo ($2,388/yr).",
+      "Systeme.io gives unlimited traffic landing pages, AB tests, and 5,000 email contacts for $17/mo."
+    ],
+    "stayReasons": [
+      "You spend $20,000+/month on Google PPC ads and rely on Unbounce Smart Traffic AI routing.",
+      "You run a dedicated paid-search agency managing client PPC landing page experiments."
+    ],
+    "tags": [
+      "unbounce vs systeme io",
+      "unbounce pricing 2026",
+      "unbounce alternative",
+      "best landing page builder 2026",
+      "free funnel builder"
+    ],
+    "voiceover": "Unbounce starts at ninety nine dollars every month on the Build plan — one thousand one hundred eighty eight dollars a year — strictly to host landing pages capped at twenty thousand monthly visitors, and it does not send follow up emails. Pair Unbounce with Mailchimp for five thousand leads and you are spending one hundred ninety nine dollars a month, or two thousand three hundred eighty eight dollars every year. Compare that in our StackCut calculator against Systeme dot io Startup: seventeen dollars a month — two hundred four dollars per year — gives you drag and drop landing pages with unlimited visitors, native AB split testing, checkout upsells, AND five thousand email subscribers with unlimited sends under one login. That cuts your annual marketing software cost by over two thousand one hundred dollars. Stay on Unbounce only if you run heavy Google Ads campaigns spending twenty thousand dollars a month where Smart Traffic AI pays for itself. For creators, freelancers, and small businesses, test Systeme dot io free under two thousand contacts using the calculator link below."
+  },
+  {
+    "id": "zapier-vs-make-50k-tasks-2026",
+    "ytTitle": "Zapier vs Make.com at 40,000 Tasks/Month: Save $6,500+/Year (2026)",
+    "thumbTopBadge": "HIGH-VOLUME AUTOMATION (2026)",
+    "contextLabel": "40,000 Monthly Tasks / Operations",
+    "competitorName": "Zapier Team (50k)",
+    "competitorMonthlyUsd": 599,
+    "competitorNote": "$7,188/yr billed monthly",
+    "winnerName": "Make.com Core (40k)",
+    "winnerMonthlyUsd": 55,
+    "winnerNote": "$660/yr · Save $6,528/year!",
+    "winnerPartnerId": "make",
+    "calculatorPath": "/compare/zapier-vs-make",
+    "barRows": [
+      {
+        "name": "Zapier Team (50,000 tasks)",
+        "price": 599,
+        "color": "#E11D48",
+        "note": "$7,188/year billed monthly"
+      },
+      {
+        "name": "Zapier Pro (10,000 tasks)",
+        "price": 189,
+        "color": "#F59E0B",
+        "note": "$2,268/year · too small for AI pipelines"
+      },
+      {
+        "name": "Make.com Core (40,000 ops)",
+        "price": 55,
+        "color": "#059669",
+        "note": "$660/year · $42/mo billed annually!"
+      }
+    ],
+    "switchReasons": [
+      "AI content agents, daily scraper syncs, and CRM webhooks easily burn 20,000–40,000 actions/month.",
+      "Zapier Team at 50k tasks hits $599/mo ($7,188/yr) vs Make.com Core 40k ops at $55/mo ($660/yr).",
+      "Visual scenario debugging, batch iterators, and HTTP webhooks work out of the box on Make."
+    ],
+    "stayReasons": [
+      "Your enterprise IT team has already standardized on Zapier Enterprise governance and SSO.",
+      "You run low-volume linear Zaps under 750 tasks/month where the dollar gap is small."
+    ],
+    "tags": [
+      "zapier vs make 50000 tasks",
+      "make com pricing 40000 ops",
+      "zapier too expensive 2026",
+      "ai automation cost",
+      "no code cost savings"
+    ],
+    "voiceover": "When you automate AI workflows, lead enrichment, or daily publishing pipelines in 2026, hitting thirty to forty thousand actions per month happens faster than you expect — and on Zapier that triggers an enterprise sized bill. Zapier Team for fifty thousand monthly tasks climbs to five hundred ninety nine dollars every single month, or seven thousand one hundred eighty eight dollars per year billed monthly. Now dial forty thousand operations into our free StackCut AI and Automation calculator. Make dot com Core covers forty thousand monthly operations for fifty five dollars a month — or just forty two dollars a month billed annually. That saves over six thousand five hundred dollars every single year — a ninety one percent drop — while giving you visual branching routers, JSON aggregators, and error handlers that Zapier struggles to match. Stay on Zapier only if corporate compliance locks you into Zapier Enterprise. If you are a builder, agency, or solo AI operator, switch your heavy workflows to Make dot com and run your exact monthly volume in our free calculator linked below."
+  },
+  {
+    "id": "mailchimp-25k-contacts-cost-2026",
+    "ytTitle": "What 25,000 Email Subscribers Really Costs in 2026 (5 Tools Compared)",
+    "thumbTopBadge": "25,000 SUBSCRIBERS (2026)",
+    "contextLabel": "25,000 Contacts Monthly Pricing",
+    "competitorName": "Mailchimp Standard (25k)",
+    "competitorMonthlyUsd": 310,
+    "competitorNote": "$3,720/yr · email only",
+    "winnerName": "Systeme.io Unlimited",
+    "winnerMonthlyUsd": 97,
+    "winnerNote": "$1,164/yr · UNLIMITED contacts!",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/calculators/email-pricing",
+    "barRows": [
+      {
+        "name": "Mailchimp Standard (25,000)",
+        "price": 310,
+        "color": "#E11D48",
+        "note": "$3,720/year · climbs to $450/mo at 50k!"
+      },
+      {
+        "name": "Kit Creator (25,000)",
+        "price": 199,
+        "color": "#475569",
+        "note": "$2,388/year · climbs to $379/mo at 50k"
+      },
+      {
+        "name": "GetResponse / Brevo (25,000)",
+        "price": 129,
+        "color": "#475569",
+        "note": "$1,548–$2,088/year · email & CRM focus"
+      },
+      {
+        "name": "Systeme.io Unlimited (UNLIMITED!)",
+        "price": 97,
+        "color": "#059669",
+        "note": "$1,164/year · NEVER rises even at 100k+ subs!"
+      }
+    ],
+    "switchReasons": [
+      "At 25,000 contacts, Mailchimp hits $310/mo ($3,720/yr) and Kit hits $199/mo ($2,388/yr).",
+      "Systeme.io Unlimited caps your bill forever at $97/mo ($81/mo annual) — even at 50k or 100k+ contacts!",
+      "Saves $2,556/year at 25k contacts and $4,236/year once you hit 50k contacts."
+    ],
+    "stayReasons": [
+      "Pure media newsletters earning major sponsor revenue through Kit Creator Network.",
+      "Large e-commerce brands deeply integrated into Klaviyo or Mailchimp Shopify product feeds."
+    ],
+    "tags": [
+      "25000 email subscribers cost 2026",
+      "mailchimp 25000 contacts price",
+      "unlimited contacts email marketing",
+      "systeme io unlimited plan",
+      "cheapest email platform large list"
+    ],
+    "voiceover": "Once your email list hits twenty five thousand subscribers, almost every major email platform starts taxing your growth aggressively. Look at the verified 2026 monthly tiers inside our StackCut email pricing calculator. Mailchimp Standard jumps to three hundred ten dollars a month — three thousand seven hundred twenty dollars per year — and climbs to four hundred fifty dollars a month at fifty thousand contacts. Kit Creator hits one hundred ninety nine dollars a month, or two thousand three hundred eighty eight dollars a year. GetResponse Starter is one hundred seventy four dollars, and Brevo Standard sits around one hundred twenty nine dollars. Now look at Systeme dot io Unlimited: ninety seven dollars a month — or eighty one dollars a month billed annually — and your bill NEVER goes up again, whether you have twenty five thousand, fifty thousand, or one hundred thousand contacts, with unlimited funnels and courses included. At twenty five thousand contacts you save two thousand five hundred fifty six dollars a year versus Mailchimp, and at fifty thousand contacts you save over four thousand two hundred dollars a year. Slide your exact subscriber number on our free calculator linked below."
+  },
+  {
+    "id": "kajabi-pro-vs-systeme-unlimited-2026",
+    "ytTitle": "Kajabi Pro ($499/mo) vs Systeme.io Unlimited ($97/mo): $4,824/Yr Saved",
+    "thumbTopBadge": "UNLIMITED PLAN AUDIT (2026)",
+    "contextLabel": "Unlimited Courses, Funnels & Contacts",
+    "competitorName": "Kajabi Pro",
+    "competitorMonthlyUsd": 499,
+    "competitorNote": "$5,988/yr · still caps at 100k contacts",
+    "winnerName": "Systeme.io Unlimited",
+    "winnerMonthlyUsd": 97,
+    "winnerNote": "$1,164/yr · truly unlimited · 0% fees",
+    "winnerPartnerId": "systeme",
+    "calculatorPath": "/compare/kajabi-vs-systeme",
+    "barRows": [
+      {
+        "name": "Kajabi Pro (100k contacts max)",
+        "price": 499,
+        "color": "#E11D48",
+        "note": "$5,988/year ($17,964 over 3 years!)"
+      },
+      {
+        "name": "ClickFunnels Optimize (150k)",
+        "price": 297,
+        "color": "#F59E0B",
+        "note": "$3,564/year · 10 courses max"
+      },
+      {
+        "name": "Systeme.io Unlimited (No caps)",
+        "price": 97,
+        "color": "#059669",
+        "note": "$1,164/year · Saves $4,824/yr vs Kajabi Pro!"
+      }
+    ],
+    "switchReasons": [
+      "Kajabi Pro drains $5,988/year ($17,964 over 3 years) — and still enforces a 100k contact limit.",
+      "Systeme.io Unlimited is $97/mo ($81/mo annual) with unlimited contacts, funnels, courses & domains.",
+      "Free hands-on migration included on annual plans so established businesses move smoothly."
+    ],
+    "stayReasons": [
+      "Your brand specifically monetizes a Kajabi custom white-label iOS/Android student app.",
+      "Your team has 20+ admin staff seats actively managing multiple departments inside Kajabi."
+    ],
+    "tags": [
+      "kajabi pro vs systeme io unlimited",
+      "kajabi pro pricing 2026",
+      "unlimited funnel builder 2026",
+      "save money on kajabi",
+      "best unlimited course platform"
+    ],
+    "voiceover": "When an online education brand scales past fifteen courses or twenty five thousand contacts on Kajabi, the Pro tier hits four hundred ninety nine dollars every single month — five thousand nine hundred eighty eight dollars a year, or nearly eighteen thousand dollars across three years. Even ClickFunnels Optimize runs two hundred ninety seven dollars a month while capping you at ten courses. Now compare that top tier head to head inside our StackCut calculator against Systeme dot io Unlimited. For ninety seven dollars a month — just eighty one dollars a month billed annually — Systeme dot io removes every ceiling: unlimited email contacts, unlimited email sends, unlimited sales funnels, unlimited hosted courses, unlimited custom domains, and zero percent transaction fees, plus free hands on migration when you choose annual billing. Switching from Kajabi Pro saves four thousand eight hundred twenty four dollars every single year, or fourteen thousand four hundred seventy two dollars over three years. Stay on Kajabi Pro only if you rely on their white label student mobile app and twenty plus admin seats. Otherwise, keep nearly fifteen thousand dollars in net profit and run your exact numbers in our free calculator linked below."
   }
 ]

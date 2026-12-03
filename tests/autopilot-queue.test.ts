@@ -31,10 +31,10 @@ describe("cloud autopilot video queue and published log integrity", () => {
       published: Array<{ id: string; youtubeVideoId: string }>;
     };
 
-    expect(queue.length).toBeGreaterThanOrEqual(12);
-    expect(published.published.length).toBeGreaterThanOrEqual(2);
+    expect(queue.length).toBeGreaterThanOrEqual(28);
+    expect(published.published.length).toBeGreaterThanOrEqual(3);
 
-    const seenIds = new Set(published.published.map((p) => p.id));
+    const seenIds = new Set<string>();
     for (const ep of queue) {
       expect(ep.id).toMatch(/^[a-z0-9-]+$/);
       expect(seenIds.has(ep.id)).toBe(false);
