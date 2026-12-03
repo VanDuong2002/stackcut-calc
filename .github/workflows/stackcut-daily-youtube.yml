@@ -1,0 +1,49 @@
+name: StackCut Daily YouTube 1080p Autopilot (21:00 VN / 9:00 AM US Eastern)
+
+on:
+  schedule:
+    # Runs every day at 14:00 UTC = 21:00 Vietnam (GMT+7) = 9:00 AM US Eastern (EST)
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-and-publish-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg, DejaVu fonts, and Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q edge-tts pillow
+
+      - name: Render 1080p Video + Custom Thumbnail & Publish to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python3 scripts/cloud-autopilot.py
+
+      - name: Commit & push updated published-videos log
+        run: |
+          git config user.name "StackCut Cloud Autopilot"
+          git config user.email "bot@stackcut-calc.local"
+          git add data/published-videos.json
+          if git diff --cached --quiet; then
+            echo "No published log updates to commit."
+          else
+            git commit -m "chore(autopilot): log published daily 1080p StackCut video"
+            git push origin master
+          fi
