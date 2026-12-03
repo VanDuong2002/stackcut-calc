@@ -35,7 +35,10 @@ describe("admin guard and affiliate link safety", () => {
   it("resolves known partner affiliate URLs and returns null for unknown partners", () => {
     const affiliates = readAffiliates();
     expect(affiliates.systeme.name).toBe("Systeme.io");
-    expect(resolvePartnerRedirectUrl("systeme")).toMatch(/^https:\/\//);
+    expect(affiliates.systeme.configured).toBe(true);
+    expect(resolvePartnerRedirectUrl("systeme")).toBe(
+      "https://systeme.io/?sa=sa02880103967f8b804df297315213bf7be46b69fd"
+    );
     expect(resolvePartnerRedirectUrl("non-existent-partner")).toBeNull();
   });
 });
