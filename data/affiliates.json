@@ -1,0 +1,66 @@
+{
+  "systeme": {
+    "id": "systeme",
+    "name": "Systeme.io",
+    "category": "All-in-One Funnel, Email & Courses",
+    "url": "https://systeme.io/",
+    "affiliateIdParam": "sa",
+    "commissionNote": "60% lifetime recurring · Instant signup · PayPal/Wise",
+    "signupUrl": "https://systeme.io/affiliate-program",
+    "configured": false
+  },
+  "kit": {
+    "id": "kit",
+    "name": "Kit (ConvertKit)",
+    "category": "Creator Email Marketing",
+    "url": "https://kit.com/",
+    "commissionNote": "30%–50% recurring · 90-day cookie · PartnerStack",
+    "signupUrl": "https://kit.com/affiliate",
+    "configured": false
+  },
+  "brevo": {
+    "id": "brevo",
+    "name": "Brevo",
+    "category": "Volume-Based Email & CRM",
+    "url": "https://www.brevo.com/",
+    "commissionNote": "Recurring via PartnerStack · PayPal/Stripe",
+    "signupUrl": "https://www.brevo.com/affiliates/",
+    "configured": false
+  },
+  "getresponse": {
+    "id": "getresponse",
+    "name": "GetResponse",
+    "category": "Email & Automation",
+    "url": "https://www.getresponse.com/",
+    "commissionNote": "33%–60% recurring · 90-day cookie · PayPal",
+    "signupUrl": "https://www.getresponse.com/affiliate-programs",
+    "configured": false
+  },
+  "make": {
+    "id": "make",
+    "name": "Make.com",
+    "category": "No-Code Workflow Automation",
+    "url": "https://www.make.com/",
+    "commissionNote": "20%–35% recurring · Payout via Wise",
+    "signupUrl": "https://www.make.com/en/partners-affiliate",
+    "configured": false
+  },
+  "elevenlabs": {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "AI Voice & Audio Studio",
+    "url": "https://elevenlabs.io/",
+    "commissionNote": "22% recurring (12 mo) · 90-day cookie · PartnerStack",
+    "signupUrl": "https://elevenlabs.io/affiliates",
+    "configured": false
+  },
+  "hostinger": {
+    "id": "hostinger",
+    "name": "Hostinger",
+    "category": "Fast Creator Web Hosting",
+    "url": "https://www.hostinger.com/",
+    "commissionNote": "Up to 60% per hosting sale",
+    "signupUrl": "https://www.hostinger.com/affiliates",
+    "configured": false
+  }
+}
