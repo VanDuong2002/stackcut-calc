@@ -8,6 +8,9 @@ import { StackSaverCalculator } from "@/components/StackSaverCalculator";
 import { EmailPricingCalculator } from "@/components/EmailPricingCalculator";
 import { AiAutomationCalculator } from "@/components/AiAutomationCalculator";
 import { PartnerLinkButton } from "@/components/PartnerLinkButton";
+import { MigrationChecklist } from "@/components/MigrationChecklist";
+import { StickyComparisonCta } from "@/components/StickyComparisonCta";
+import { readSiteConfig } from "@/lib/affiliates";
 
 export function generateStaticParams() {
   return COMPARISONS.map((c) => ({ slug: c.slug }));
@@ -25,10 +28,18 @@ export async function generateMetadata({
   return {
     title: spec.title,
     description: spec.subtitle,
+    alternates: {
+      canonical: `/compare/${spec.slug}`,
+    },
     openGraph: {
       title: spec.title,
       description: spec.quickVerdict,
       type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: spec.title,
+      description: spec.quickVerdict,
     },
   };
 }
@@ -53,6 +64,8 @@ export default async function ComparisonDetailPage({
     ((spec.competitorMonthlyUsd - spec.winnerMonthlyUsd) / Math.max(spec.competitorMonthlyUsd, 1)) * 100
   );
 
+  const baseUrl = readSiteConfig().baseUrl.replace(/\/+$/, "");
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -66,11 +79,40 @@ export default async function ComparisonDetailPage({
     })),
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "2027 Comparisons",
+        item: `${baseUrl}/compare`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: `${spec.competitorName} vs ${spec.winnerName}`,
+        item: `${baseUrl}/compare/${spec.slug}`,
+      },
+    ],
+  };
+
   return (
-    <div className="mx-auto max-w-6xl px-4 pt-8 pb-20 sm:px-6">
+    <div className="mx-auto max-w-6xl px-4 pt-8 pb-24 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       <Link
@@ -260,6 +302,16 @@ export default async function ComparisonDetailPage({
         </div>
       </section>
 
+      {/* Interactive Zero-Downtime 5-Step Migration Checklist */}
+      <MigrationChecklist
+        slug={spec.slug}
+        competitorName={spec.competitorName}
+        winnerName={spec.winnerName}
+        winnerPartnerId={spec.winnerPartnerId}
+        mode={spec.mode}
+        annualSavingsUsd={annualSavings}
+      />
+
       {/* FAQs */}
       <section className="mt-12 rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
         <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900">
@@ -305,6 +357,13 @@ export default async function ComparisonDetailPage({
           ))}
         </div>
       </section>
+      <StickyComparisonCta
+        slug={spec.slug}
+        competitorName={spec.competitorName}
+        winnerName={spec.winnerName}
+        winnerPartnerId={spec.winnerPartnerId}
+        annualSavingsUsd={annualSavings}
+      />
     </div>
   );
 }

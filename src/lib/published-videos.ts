@@ -51,3 +51,57 @@ export function getPublishedVideoForSlug(
   }
   return null;
 }
+
+export interface AutopilotStatusSummary {
+  totalQueued: number;
+  publishedCount: number;
+  remainingCount: number;
+  latestPublished: PublishedVideoRecord[];
+  nextEpisode: {
+    id: string;
+    ytTitle: string;
+    winnerPartnerId: string;
+    calculatorPath: string;
+  } | null;
+}
+
+export function readAutopilotStatus(
+  dataDir = path.join(process.cwd(), "data")
+): AutopilotStatusSummary {
+  const published = readPublishedVideos(dataDir);
+  const publishedIds = new Set(published.map((p) => p.id));
+  const queuePath = path.join(dataDir, "video-queue.json");
+  let queue: Array<{
+    id: string;
+    ytTitle: string;
+    winnerPartnerId: string;
+    calculatorPath: string;
+  }> = [];
+
+  if (fs.existsSync(queuePath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(queuePath, "utf-8"));
+      if (Array.isArray(parsed)) queue = parsed;
+    } catch {
+      queue = [];
+    }
+  }
+
+  const remaining = queue.filter((ep) => !publishedIds.has(ep.id));
+  const next = remaining[0] || null;
+
+  return {
+    totalQueued: queue.length,
+    publishedCount: published.length,
+    remainingCount: remaining.length,
+    latestPublished: [...published].reverse().slice(0, 6),
+    nextEpisode: next
+      ? {
+          id: next.id,
+          ytTitle: next.ytTitle,
+          winnerPartnerId: next.winnerPartnerId,
+          calculatorPath: next.calculatorPath,
+        }
+      : null,
+  };
+}

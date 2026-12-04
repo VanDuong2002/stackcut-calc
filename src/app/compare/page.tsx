@@ -4,9 +4,10 @@ import { ArrowRight, Scale } from "lucide-react";
 import { COMPARISONS, type ComparisonCategory } from "@/lib/comparisons";
 
 export const metadata: Metadata = {
-  title: "2027 SaaS & Creator Pricing Comparisons (22+ Interactive Breakdowns)",
+  title: "2027 SaaS & Creator Pricing Comparisons (25 Interactive Breakdowns)",
   description:
     "Interactive 2027 side-by-side pricing calculators for ClickFunnels, Kajabi, Mailchimp, Kit, Teachable, Skool, GoHighLevel, Gumroad, Stan Store, Zapier, Make.com & Systeme.io.",
+  alternates: { canonical: "/compare" },
 };
 
 const CATEGORIES: ComparisonCategory[] = [

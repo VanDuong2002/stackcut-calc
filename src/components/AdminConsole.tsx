@@ -10,16 +10,19 @@ import {
   Settings,
 } from "lucide-react";
 import type { AffiliatesMap, SiteConfig } from "@/lib/affiliates";
+import type { AutopilotStatusSummary } from "@/lib/published-videos";
 import { generateLaunchKit } from "@/lib/launch-kit";
 
 interface AdminConsoleProps {
   initialConfig: SiteConfig;
   initialAffiliates: AffiliatesMap;
+  autopilot?: AutopilotStatusSummary;
 }
 
 export function AdminConsole({
   initialConfig,
   initialAffiliates,
+  autopilot,
 }: AdminConsoleProps) {
   const [tab, setTab] = useState<"settings" | "launch">("settings");
   const [baseUrl, setBaseUrl] = useState(initialConfig.baseUrl);
@@ -123,6 +126,42 @@ export function AdminConsole({
 
         {tab === "settings" ? (
           <div className="mt-6 space-y-6">
+            {/* YouTube Autopilot Live Status Monitor */}
+            {autopilot ? (
+              <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">
+                      YouTube 2027 Cloud Autopilot (Long + Shorts · 21:00 VN hàng ngày)
+                    </p>
+                    <p className="mt-1 text-sm font-semibold text-slate-900">
+                      Đã đăng: <span className="font-mono text-emerald-700">{autopilot.publishedCount}</span> video · Còn lại trong hàng đợi:{" "}
+                      <span className="font-mono text-slate-900">{autopilot.remainingCount}/{autopilot.totalQueued}</span> tập
+                    </p>
+                  </div>
+                  {autopilot.nextEpisode ? (
+                    <span
+                      className={`rounded-full px-3 py-1 text-xs font-bold ${
+                        affiliates[autopilot.nextEpisode.winnerPartnerId]?.configured
+                          ? "bg-emerald-600 text-white"
+                          : "bg-rose-600 text-white"
+                      }`}
+                    >
+                      {affiliates[autopilot.nextEpisode.winnerPartnerId]?.configured
+                        ? `Tập tới đã có link ăn hoa hồng (${autopilot.nextEpisode.winnerPartnerId})`
+                        : `CẢNH BÁO: Tập tới chưa gắn link (${autopilot.nextEpisode.winnerPartnerId})`}
+                    </span>
+                  ) : null}
+                </div>
+                {autopilot.nextEpisode ? (
+                  <p className="mt-2 text-xs text-slate-700">
+                    <strong>Tập lên sóng kế tiếp:</strong> {autopilot.nextEpisode.ytTitle}{" "}
+                    <span className="font-mono text-slate-500">({autopilot.nextEpisode.calculatorPath})</span>
+                  </p>
+                ) : null}
+              </div>
+            ) : null}
+
             {/* Site & Analytics */}
             <div className="grid gap-4 rounded-2xl border border-stone-200 bg-stone-50 p-4 sm:grid-cols-2">
               <div>

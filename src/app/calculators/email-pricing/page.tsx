@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Email Marketing Pricing Calculator 2027 (500 to 50,000 Subscribers)",
   description:
     "Slide to your exact subscriber count and compare verified 2027 monthly & annual pricing for Mailchimp, Kit (ConvertKit), Brevo, GetResponse, and Systeme.io.",
+  alternates: { canonical: "/calculators/email-pricing" },
 };
 
 export default function EmailPricingPage() {

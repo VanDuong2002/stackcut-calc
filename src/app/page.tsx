@@ -1,14 +1,37 @@
 import Link from "next/link";
-import { ArrowRight, Calculator, Mail, Scale, ShieldCheck, Workflow } from "lucide-react";
+import { ArrowRight, Calculator, Mail, PlayCircle, Scale, ShieldCheck, Workflow } from "lucide-react";
 import { StackSaverCalculator } from "@/components/StackSaverCalculator";
 import { COMPARISONS } from "@/lib/comparisons";
 import { readSiteConfig } from "@/lib/affiliates";
+import { readPublishedVideos } from "@/lib/published-videos";
 
 export default function HomePage() {
   const config = readSiteConfig();
+  const latestVideos = [...readPublishedVideos()].reverse().slice(0, 3);
+  const baseUrl = config.baseUrl.replace(/\/+$/, "");
+
+  const appJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "StackCut 2027 SaaS & Creator Cost Calculator",
+    url: baseUrl,
+    applicationCategory: "FinanceApplication",
+    operatingSystem: "Any",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+    },
+    description:
+      "Free interactive 2027 cost calculator comparing ClickFunnels, Kajabi, Mailchimp, Kit, Teachable, Skool, Zapier, Make.com & Systeme.io.",
+  };
 
   return (
     <div className="mx-auto max-w-6xl px-4 pt-10 pb-16 sm:px-6 sm:pt-14">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }}
+      />
       {/* Compact High-Trust Hero */}
       <section className="mx-auto max-w-3xl text-center">
         <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-emerald-800">
@@ -150,6 +173,53 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* Latest Published YouTube Video Breakdowns (Auto-synced from Cloud Autopilot) */}
+      {latestVideos.length > 0 ? (
+        <section className="mt-16">
+          <div className="flex items-center justify-between gap-4">
+            <div>
+              <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+                Latest Video Cost Audits
+              </h2>
+              <p className="mt-1 text-sm text-slate-600">
+                2-minute visual breakdowns updated daily from the StackCut YouTube channel.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
+            {latestVideos.map((vid) => (
+              <a
+                key={vid.youtubeVideoId}
+                href={`https://youtu.be/${vid.youtubeVideoId}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-2xl border border-stone-200 bg-white transition hover:border-emerald-400 hover:shadow-md"
+              >
+                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`https://i.ytimg.com/vi/${vid.youtubeVideoId}/hqdefault.jpg`}
+                    alt={vid.ytTitle}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                  />
+                  <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-slate-950/85 px-2.5 py-1 text-[11px] font-semibold text-white">
+                    <PlayCircle className="h-3.5 w-3.5 text-emerald-400" />
+                    Watch on YouTube
+                  </span>
+                </div>
+                <div className="p-4">
+                  <h3 className="line-clamp-2 text-sm font-bold leading-snug text-slate-900 group-hover:text-emerald-700">
+                    {vid.ytTitle}
+                  </h3>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }

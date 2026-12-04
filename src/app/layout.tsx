@@ -23,6 +23,9 @@ export function generateMetadata(): Metadata {
   const baseUrl = config.baseUrl || "http://localhost:3000";
   return {
     metadataBase: new URL(baseUrl),
+    alternates: {
+      canonical: "/",
+    },
     title: {
       default: `${config.siteName} — ${config.tagline}`,
       template: `%s | ${config.siteName}`,
@@ -35,6 +38,12 @@ export function generateMetadata(): Metadata {
       title: `${config.siteName} — Cut Your SaaS & Creator Software Bill`,
       description:
         "Interactive 2027 cost calculators comparing email, funnel, course & AI automation platforms side by side.",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${config.siteName} — Cut Your 2027 SaaS Software Bill`,
+      description:
+        "Free, zero-signup 2027 pricing calculators comparing ClickFunnels, Kajabi, Mailchimp, Kit, Systeme.io, Zapier & Make.com.",
     },
   };
 }

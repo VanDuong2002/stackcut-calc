@@ -8,5 +8,6 @@ out/
 .video_tmp/
 marketing-kit/*.mp4
 marketing-kit/*.png
+marketing-kit/pinterest-2027/*.png
 __pycache__/
 *.pyc

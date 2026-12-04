@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Creator & Funnel Stack Cost Calculator (2027)",
   description:
     "Calculate your exact monthly, annual, and 3-year SaaS software bill across ClickFunnels, Kajabi, Mailchimp, Kit, Teachable & Zapier vs. lean all-in-one alternatives.",
+  alternates: { canonical: "/calculators/stack-saver" },
 };
 
 export default function StackSaverPage() {

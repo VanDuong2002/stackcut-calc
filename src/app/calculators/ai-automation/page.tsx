@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Zapier vs Make.com & ElevenLabs AI Cost Calculator (2027)",
   description:
     "Estimate your monthly no-code automation bill (Zapier vs Make.com from 500 to 50,000 operations) and exact ElevenLabs AI voice tier in seconds.",
+  alternates: { canonical: "/calculators/ai-automation" },
 };
 
 export default function AiAutomationPage() {
