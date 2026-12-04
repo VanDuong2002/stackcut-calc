@@ -28,13 +28,13 @@ export function generateMetadata(): Metadata {
       template: `%s | ${config.siteName}`,
     },
     description:
-      "Free, zero-signup 2026 pricing calculators for creators and indie businesses. Compare real annual costs across ClickFunnels, Kajabi, Mailchimp, Kit, Systeme.io, Zapier, Make.com & ElevenLabs.",
+      "Free, zero-signup 2027 pricing calculators for creators and indie businesses. Compare real annual costs across ClickFunnels, Kajabi, Mailchimp, Kit, Systeme.io, Zapier, Make.com & ElevenLabs.",
     openGraph: {
       type: "website",
       siteName: config.siteName,
       title: `${config.siteName} — Cut Your SaaS & Creator Software Bill`,
       description:
-        "Interactive 2026 cost calculators comparing email, funnel, course & AI automation platforms side by side.",
+        "Interactive 2027 cost calculators comparing email, funnel, course & AI automation platforms side by side.",
     },
   };
 }

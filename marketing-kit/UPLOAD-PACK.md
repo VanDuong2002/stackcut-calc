@@ -11,7 +11,7 @@
 * **Thumbnail file:** `d:\Anti_\stackcut-calc\marketing-kit\yt-thumb-1-clickfunnels-vs-systeme.png`
 * **Title:**
 ```text
-ClickFunnels vs Systeme.io Real Cost in 2026 (5,000 Contacts Breakdown)
+ClickFunnels vs Systeme.io Real Cost in 2027 (5,000 Contacts Breakdown)
 ```
 * **Description (copy nguyên văn — link bấm được trực tiếp):**
 ```text
@@ -40,7 +40,7 @@ Disclosure: Some links above are affiliate links. If you upgrade through them, I
 ```
 * **Tags:**
 ```text
-clickfunnels vs systeme io, systeme io pricing 2026, clickfunnels pricing 2026, clickfunnels alternative, best funnel builder 2026, online course platform comparison, creator software stack
+clickfunnels vs systeme io, systeme io pricing 2027, clickfunnels pricing 2027, clickfunnels alternative, best funnel builder 2027, online course platform comparison, creator software stack
 ```
 
 ---
@@ -51,14 +51,14 @@ clickfunnels vs systeme io, systeme io pricing 2026, clickfunnels pricing 2026, 
 * **Thumbnail file:** `d:\Anti_\stackcut-calc\marketing-kit\yt-thumb-2-mailchimp-pricing.png`
 * **Title:**
 ```text
-Mailchimp Pricing in 2026 Is Wild — Real Cost for 1K, 5K & 10K Subscribers
+Mailchimp Pricing in 2027 Is Wild — Real Cost for 1K, 5K & 10K Subscribers
 ```
 * **Description:**
 ```text
 Compare your exact email list size live (500 to 50,000 contacts — free slider):
 👉 https://stackcut-calc.vercel.app/calculators/email-pricing
 
-Platforms featured in this 2026 breakdown:
+Platforms featured in this 2027 breakdown:
 • Systeme.io (Free up to 2,000 contacts + funnels & courses): https://stackcut-calc.vercel.app/go/systeme
 • Kit / ConvertKit (Free up to 10,000 basic newsletter subs): https://stackcut-calc.vercel.app/go/kit
 • Brevo (Volume-based email & CRM): https://stackcut-calc.vercel.app/go/brevo
@@ -75,7 +75,7 @@ Disclosure: Some links above are affiliate links that support StackCut at no ext
 ```
 * **Tags:**
 ```text
-mailchimp pricing 2026, mailchimp alternative, email marketing pricing comparison, convertkit vs mailchimp, kit pricing 2026, systeme io email marketing, cheapest email marketing 5000 subscribers
+mailchimp pricing 2027, mailchimp alternative, email marketing pricing comparison, convertkit vs mailchimp, kit pricing 2027, systeme io email marketing, cheapest email marketing 5000 subscribers
 ```
 
 ---
@@ -91,20 +91,20 @@ I built a free, no-signup calculator to expose how much creators overpay for sta
 ```text
 Hey everyone — I kept seeing solo creators and indie founders paying $200–$400/month across 4 separate subscriptions (funnel builder + email marketing + course hosting + Zapier) before even making consistent revenue.
 
-So I built a lightweight, 100% free interactive calculator (no email gate, no login) using verified 2026 pricing tiers:
+So I built a lightweight, 100% free interactive calculator (no email gate, no login) using verified 2027 pricing tiers:
 https://stackcut-calc.vercel.app/calculators/stack-saver
 
 You pick your current tools + subscriber count, toggle monthly/annual billing, and it instantly breaks down your 1-year and 3-year software spend vs. consolidating into a lean stack — plus generates a shareable URL for your breakdown.
 
 Also added a 500–50,000 subscriber Email Pricing Comparator (https://stackcut-calc.vercel.app/calculators/email-pricing) and a Zapier vs Make.com Cost Calculator (https://stackcut-calc.vercel.app/calculators/ai-automation).
 
-Would love brutal feedback on any 2026 pricing tier I should update or other tools I should add next!
+Would love brutal feedback on any 2027 pricing tier I should update or other tools I should add next!
 ```
 
 ### Post B — `r/EmailMarketing` (đăng sau Post A 1–2 ngày)
 * **Title:**
 ```text
-Made a free interactive 2026 Email Pricing Calculator (500 to 50,000 contacts) comparing Mailchimp, Kit, Brevo, GetResponse & Systeme.io
+Made a free interactive 2027 Email Pricing Calculator (500 to 50,000 contacts) comparing Mailchimp, Kit, Brevo, GetResponse & Systeme.io
 ```
 * **Body:**
 ```text
@@ -139,15 +139,15 @@ No signup wall — curious what operation volume made you switch (or stay on Zap
 
 1. **Pin 1** — `d:\Anti_\stackcut-calc\marketing-kit\pin-1-stack-cost-saver.png`
    * **Link:** `https://stackcut-calc.vercel.app/calculators/stack-saver`
-   * **Title:** `Free 2026 Creator Stack Cost Calculator — Stop Overpaying $2,200/Yr`
-   * **Description:** `Paying separately for funnels, email marketing, and course hosting? Use this free interactive 2026 SaaS Cost Calculator to compare ClickFunnels, Kajabi, Mailchimp & Teachable against lean all-in-one alternatives in 10 seconds. No signup required! #onlinebusinesstools #creatorbusiness #solopreneur #emailmarketing #sidehustle2026`
+   * **Title:** `Free 2027 Creator Stack Cost Calculator — Stop Overpaying $2,200/Yr`
+   * **Description:** `Paying separately for funnels, email marketing, and course hosting? Use this free interactive 2027 SaaS Cost Calculator to compare ClickFunnels, Kajabi, Mailchimp & Teachable against lean all-in-one alternatives in 10 seconds. No signup required! #onlinebusinesstools #creatorbusiness #solopreneur #emailmarketing #sidehustle2027`
 
-2. **Pin 2** — `d:\Anti_\stackcut-calc\marketing-kit\pin-2-email-pricing-2026.png`
+2. **Pin 2** — `d:\Anti_\stackcut-calc\marketing-kit\pin-2-email-pricing-2027.png`
    * **Link:** `https://stackcut-calc.vercel.app/calculators/email-pricing`
-   * **Title:** `2026 Email Marketing Pricing Chart: 1K to 50K Subscribers Compared`
+   * **Title:** `2027 Email Marketing Pricing Chart: 1K to 50K Subscribers Compared`
    * **Description:** `Compare exact monthly and annual prices for Mailchimp, Kit (ConvertKit), Brevo, GetResponse, and Systeme.io with our free interactive slider. See which email platform saves you the most as your list grows! #emailmarketing #newslettergrowth #bloggingtips #convertkit #mailchimp`
 
 3. **Pin 3** — `d:\Anti_\stackcut-calc\marketing-kit\pin-3-zapier-vs-make.png`
    * **Link:** `https://stackcut-calc.vercel.app/compare/zapier-vs-make`
    * **Title:** `Zapier vs Make.com Real Cost Calculator (Save Up to 90% on Automation)`
-   * **Description:** `Building AI or no-code workflows? Plug your monthly task volume into this free 2026 calculator to see exact Zapier vs Make.com pricing + ElevenLabs voice costs. #nocode #automation #aitools #solopreneur #productivitytools`
+   * **Description:** `Building AI or no-code workflows? Plug your monthly task volume into this free 2027 calculator to see exact Zapier vs Make.com pricing + ElevenLabs voice costs. #nocode #automation #aitools #solopreneur #productivitytools`

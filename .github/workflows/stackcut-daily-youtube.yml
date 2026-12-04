@@ -1,4 +1,4 @@
-name: StackCut Daily YouTube 1080p Autopilot (21:00 VN / 9:00 AM US Eastern)
+name: StackCut Daily YouTube 2027 Autopilot (Long + Shorts · 21:00 VN)
 
 on:
   schedule:
@@ -12,7 +12,7 @@ permissions:
 jobs:
   render-and-publish-video:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
 
     steps:
       - name: Checkout repository
@@ -29,7 +29,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -q edge-tts pillow
 
-      - name: Render 1080p Video + Custom Thumbnail & Publish to YouTube
+      - name: Render 1080p Long Video + 9:16 Short + Custom Thumbnail & Publish to YouTube
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -44,6 +44,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No published log updates to commit."
           else
-            git commit -m "chore(autopilot): log published daily 1080p StackCut video"
+            git commit -m "chore(autopilot): log published daily 2027 StackCut video & Short"
             git push origin master
           fi

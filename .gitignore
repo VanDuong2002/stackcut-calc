@@ -8,3 +8,5 @@ out/
 .video_tmp/
 marketing-kit/*.mp4
 marketing-kit/*.png
+__pycache__/
+*.pyc

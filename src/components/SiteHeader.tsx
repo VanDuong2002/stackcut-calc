@@ -14,7 +14,7 @@ export function SiteHeader({ siteName }: { siteName: string }) {
               {siteName}
             </span>
             <span className="hidden text-[11px] font-medium text-slate-500 sm:block">
-              2026 SaaS Cost Calculators
+              2027 SaaS Cost Calculators
             </span>
           </div>
         </Link>

@@ -4,7 +4,7 @@ import { readSiteConfig } from "@/lib/affiliates";
 export const metadata: Metadata = {
   title: "Pricing Methodology & Verification",
   description:
-    "How StackCut collects, verifies, and models 2026 SaaS pricing tiers for creator, email, and automation platforms.",
+    "How StackCut collects, verifies, and models 2027 SaaS pricing tiers for creator, email, and automation platforms.",
 };
 
 export default function MethodologyPage() {

@@ -23,7 +23,7 @@ export default function HomePage() {
         <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
           Select the funnel, email, course, and automation tools you pay for today.
           See your exact 1-year and 3-year software bill side-by-side against lean
-          2026 alternatives in 10 seconds.
+          2027 alternatives in 10 seconds.
         </p>
       </section>
 
@@ -37,7 +37,7 @@ export default function HomePage() {
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-900">
-              All Free 2026 Cost Calculators
+              All Free 2027 Cost Calculators
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               Zero login walls, zero sales popups — just transparent pricing math.
@@ -110,7 +110,7 @@ export default function HomePage() {
         <div className="flex items-center justify-between gap-4">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-900">
-              Head-to-Head 2026 Pricing Breakdowns
+              Head-to-Head 2027 Pricing Breakdowns
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               Honest comparisons — including who should <strong>not</strong> switch.
@@ -125,7 +125,7 @@ export default function HomePage() {
         </div>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {COMPARISONS.map((cmp) => (
+          {COMPARISONS.slice(0, 9).map((cmp) => (
             <Link
               key={cmp.slug}
               href={`/compare/${cmp.slug}`}

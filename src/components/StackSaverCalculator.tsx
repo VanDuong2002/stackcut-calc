@@ -299,7 +299,7 @@ export function StackSaverCalculator({
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
                 <TrendingDown className="h-3.5 w-3.5" />
-                Live 2026 Cost Audit
+                Live 2027 Cost Audit
               </span>
               {result.savingsPercent > 0 ? (
                 <span className="rounded-full bg-slate-900 px-2.5 py-1 font-mono text-xs font-bold text-white">
