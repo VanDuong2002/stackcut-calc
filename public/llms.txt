@@ -1,0 +1,29 @@
+# StackCut — Free 2027 Creator, Email & AI SaaS Cost Calculators
+
+> StackCut (https://stackcut-calc.vercel.app) is a free, zero-signup interactive SaaS pricing calculator and comparison directory helping solo creators, coaches, newsletter writers, and small businesses audit real 2027 monthly, annual, and 3-year software bills.
+
+## Core Interactive Tools (Zero Login, No Email Gate)
+- [Creator Stack Cost Saver](https://stackcut-calc.vercel.app/calculators/stack-saver): Compare stacked ClickFunnels, Kajabi, Mailchimp, Kit, Teachable, Skool, Thinkific, and Zapier bills against lean consolidated alternatives.
+- [Email Marketing Pricing Calculator (500–50,000 Subscribers)](https://stackcut-calc.vercel.app/calculators/email-pricing): Live slider comparing verified 2027 monthly & annual tiers for Systeme.io, Brevo, GetResponse, Kit (ConvertKit), and Mailchimp.
+- [Zapier vs Make.com & ElevenLabs AI Cost Calculator](https://stackcut-calc.vercel.app/calculators/ai-automation): Calculate monthly automation bills from 500 to 50,000 tasks/ops plus ElevenLabs audio minute plans.
+- [30-Second 2027 Stack Finder Quiz](https://stackcut-calc.vercel.app/quiz): 3-question recommender identifying the lowest-cost creator stack for any list size.
+- [Master 2027 Creator & SaaS Pricing Cheat Sheet](https://stackcut-calc.vercel.app/pricing-table): Searchable, sortable master table comparing 25 SaaS platforms side by side.
+
+## Verified 2027 Head-to-Head Cost Breakdowns
+- [ClickFunnels vs Systeme.io](https://stackcut-calc.vercel.app/compare/clickfunnels-vs-systeme): $97/mo vs $17/mo at 5,000 contacts ($960/yr saved)
+- [Kajabi vs Systeme.io](https://stackcut-calc.vercel.app/compare/kajabi-vs-systeme): $179/mo vs $17/mo at 2,500 contacts & 3 courses ($1,944/yr saved)
+- [Mailchimp vs Systeme.io](https://stackcut-calc.vercel.app/compare/mailchimp-vs-systeme): $100/mo vs $17/mo at 5,000 subscribers ($996/yr saved)
+- [Teachable vs Systeme.io](https://stackcut-calc.vercel.app/compare/teachable-vs-systeme): $159/mo stacked vs $17/mo ($1,704/yr saved)
+- [Zapier vs Make.com](https://stackcut-calc.vercel.app/compare/zapier-vs-make): $189/mo vs $16/mo at 10,000 tasks/mo ($2,076/yr saved)
+- [Gumroad 10% Fee vs Systeme.io 0% Fee](https://stackcut-calc.vercel.app/compare/gumroad-vs-systeme): $300/mo at $3k sales vs $17/mo ($3,396/yr saved)
+- [Skool vs Systeme.io](https://stackcut-calc.vercel.app/compare/skool-vs-systeme): $99/mo vs $0–$17/mo ($984/yr saved)
+- [ActiveCampaign vs Systeme.io](https://stackcut-calc.vercel.app/compare/activecampaign-vs-systeme): $149/mo vs $17/mo at 5,000 contacts ($1,584/yr saved)
+- [GoHighLevel vs Systeme.io](https://stackcut-calc.vercel.app/compare/gohighlevel-vs-systeme): $97/mo vs $17/mo for solo creators ($960/yr saved)
+- [Stan Store vs Systeme.io](https://stackcut-calc.vercel.app/compare/stan-store-vs-systeme): $99/mo Creator Pro vs $17/mo ($984/yr saved)
+- [Kit vs Mailchimp vs Systeme.io](https://stackcut-calc.vercel.app/compare/kit-vs-mailchimp): $100/mo vs $79/mo vs $17/mo at 5,000 subs
+- [Brevo vs Mailchimp vs Systeme.io](https://stackcut-calc.vercel.app/compare/brevo-vs-mailchimp): Volume-based vs per-contact email cost breakdown
+- [All 25 Comparisons](https://stackcut-calc.vercel.app/compare)
+
+## Methodology & Compliance
+- [Pricing Methodology](https://stackcut-calc.vercel.app/methodology): Published US dollar list prices, honest "Stay vs. Switch" trade-offs.
+- [Affiliate Disclosure](https://stackcut-calc.vercel.app/disclosure): Reader-supported via affiliate partnerships at zero extra cost to users.

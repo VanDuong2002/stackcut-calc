@@ -1,11 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { AudioLines, Workflow } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { AudioLines, Check, Copy, Download, Workflow } from "lucide-react";
 import {
   calculateAiAutomationCosts,
   type BillingCycle,
 } from "@/lib/pricing-engine";
+import { downloadAuditCardPng } from "@/lib/audit-card-canvas";
+import { trackEvent } from "@/lib/client-track";
 import { PartnerLinkButton } from "./PartnerLinkButton";
 
 interface AiAutomationCalculatorProps {
@@ -22,6 +24,22 @@ export function AiAutomationCalculator({
   const [operationsPerMonth, setOperationsPerMonth] = useState(initialOps);
   const [audioMinutesPerMonth, setAudioMinutesPerMonth] = useState(initialAudioMinutes);
   const [billing, setBilling] = useState<BillingCycle>("monthly");
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined" || window.location.search.length <= 1) return;
+    const sp = new URLSearchParams(window.location.search);
+    const ops = Number(sp.get("ops"));
+    if (Number.isFinite(ops) && ops >= 500 && ops <= 50000) {
+      setOperationsPerMonth(Math.round(ops / 500) * 500);
+    }
+    const mins = Number(sp.get("mins"));
+    if (Number.isFinite(mins) && mins >= 10 && mins <= 600) {
+      setAudioMinutesPerMonth(Math.round(mins / 10) * 10);
+    }
+    const b = sp.get("billing");
+    if (b === "annual" || b === "monthly") setBilling(b);
+  }, []);
 
   const result = useMemo(
     () =>
@@ -50,7 +68,7 @@ export function AiAutomationCalculator({
               Adjust Your Monthly Usage
             </h2>
             <p className="text-xs text-slate-500">
-              Live 2026 pricing for no-code automation (Zapier vs Make.com) &amp; AI voice generation (ElevenLabs).
+              Live 2027 pricing for no-code automation (Zapier vs Make.com) &amp; AI voice generation (ElevenLabs).
             </p>
           </div>
           <div className="inline-flex self-start rounded-xl border border-stone-200 bg-stone-100 p-1 text-xs font-semibold">
@@ -214,7 +232,7 @@ export function AiAutomationCalculator({
             </div>
           </div>
 
-          <div className="mt-6">
+          <div className="mt-6 space-y-2.5">
             <PartnerLinkButton
               partnerId="make"
               label="Try Make.com Free (1,000 ops/mo included)"
@@ -223,6 +241,61 @@ export function AiAutomationCalculator({
               variant="primary"
               className="w-full"
             />
+            <div className="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={async () => {
+                  if (typeof window === "undefined") return;
+                  const qs = new URLSearchParams({
+                    ops: String(operationsPerMonth),
+                    mins: String(audioMinutesPerMonth),
+                    billing,
+                  }).toString();
+                  const url = `${window.location.origin}/calculators/ai-automation?${qs}`;
+                  try {
+                    await navigator.clipboard.writeText(url);
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 2000);
+                  } catch {
+                    window.history.replaceState(null, "", `?${qs}`);
+                  }
+                }}
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:border-slate-300"
+              >
+                {copied ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
+                {copied ? "Copied!" : "Share Quote"}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  downloadAuditCardPng(
+                    {
+                      badge: "2027 No-Code Automation Cost Audit",
+                      headline: `Zapier vs Make.com at ${operationsPerMonth.toLocaleString()} Ops/Mo`,
+                      contextLine: `${billing === "annual" ? "Annual billing" : "Monthly billing"} · Verified 2027 task tiers`,
+                      currentLabel: `Zapier (${result.zapier.planName})`,
+                      currentMonthlyUsd: result.zapier.monthlyPriceUsd,
+                      winnerLabel: `Make.com (${result.make.planName})`,
+                      winnerMonthlyUsd: result.make.monthlyPriceUsd,
+                      annualSavingsUsd: result.automationAnnualSavingsUsd,
+                      threeYearSavingsUsd: result.automationAnnualSavingsUsd * 3,
+                      savingsPercent: result.automationSavingsPercent,
+                      footerUrl: `stackcut-calc.vercel.app/calculators/ai-automation?ops=${operationsPerMonth}`,
+                    },
+                    `stackcut-zapier-vs-make-${operationsPerMonth}-ops.png`
+                  );
+                  trackEvent("audit_card_downloaded", {
+                    calculator: "ai-automation",
+                    operations: operationsPerMonth,
+                    annual_savings_usd: result.automationAnnualSavingsUsd,
+                  });
+                }}
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50/70 px-3 py-2 text-xs font-semibold text-emerald-800 hover:border-emerald-400"
+              >
+                <Download className="h-3.5 w-3.5" />
+                Save PNG Card
+              </button>
+            </div>
           </div>
         </div>
 

@@ -39,6 +39,12 @@ export function SiteHeader({ siteName }: { siteName: string }) {
             AI &amp; Automation
           </Link>
           <Link
+            href="/pricing-table"
+            className="hidden rounded-lg px-2.5 py-1.5 transition hover:bg-stone-100 hover:text-slate-900 md:inline-block"
+          >
+            2027 Table
+          </Link>
+          <Link
             href="/compare"
             className="rounded-lg px-2.5 py-1.5 transition hover:bg-stone-100 hover:text-slate-900"
           >

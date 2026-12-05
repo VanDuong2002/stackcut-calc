@@ -38,6 +38,16 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
                   AI &amp; Automation Calculator
                 </Link>
               </li>
+              <li>
+                <Link href="/pricing-table" className="hover:text-emerald-700">
+                  2027 Master Pricing Table
+                </Link>
+              </li>
+              <li>
+                <Link href="/quiz" className="hover:text-emerald-700">
+                  30-Second Stack Quiz
+                </Link>
+              </li>
             </ul>
           </div>
 
