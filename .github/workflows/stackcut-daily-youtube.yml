@@ -1,9 +1,9 @@
-name: StackCut Daily YouTube 2027 Autopilot (Long + Shorts · 21:00 VN)
+name: StackCut Daily YouTube 2027 Autopilot (Long + Shorts · 20:23 VN)
 
 on:
   schedule:
-    # Runs every day at 14:00 UTC = 21:00 Vietnam (GMT+7) = 9:00 AM US Eastern (EST)
-    - cron: "0 14 * * *"
+    # Runs daily at 13:23 UTC = 20:23 Vietnam (GMT+7) = 8:23 AM US Eastern (odd minute avoids GitHub :00 peak delays)
+    - cron: "23 13 * * *"
   workflow_dispatch:
 
 permissions:

@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/calculators/stack-saver",
     "/calculators/email-pricing",
     "/calculators/ai-automation",
+    "/quiz",
     "/compare",
     "/methodology",
     "/disclosure",

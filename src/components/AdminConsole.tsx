@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import {
   Check,
   Copy,
+  Crosshair,
   ExternalLink,
   Megaphone,
   Save,
@@ -24,7 +25,7 @@ export function AdminConsole({
   initialAffiliates,
   autopilot,
 }: AdminConsoleProps) {
-  const [tab, setTab] = useState<"settings" | "launch">("settings");
+  const [tab, setTab] = useState<"settings" | "launch" | "sniper">("settings");
   const [baseUrl, setBaseUrl] = useState(initialConfig.baseUrl);
   const [gaMeasurementId, setGaMeasurementId] = useState(
     initialConfig.gaMeasurementId
@@ -119,7 +120,17 @@ export function AdminConsole({
               }`}
             >
               <Megaphone className="h-3.5 w-3.5" />
-              Bộ Kéo Traffic (Launch Kit)
+              Launch Kit
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab("sniper")}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 transition ${
+                tab === "sniper" ? "bg-emerald-600 text-white shadow-sm" : "text-emerald-800 hover:text-emerald-950"
+              }`}
+            >
+              <Crosshair className="h-3.5 w-3.5" />
+              Săn Khách #1
             </button>
           </div>
         </div>
@@ -267,6 +278,96 @@ export function AdminConsole({
               <Save className="h-4 w-4" />
               {saving ? "Đang lưu..." : "Lưu cấu hình Affiliate & GA4"}
             </button>
+          </div>
+        ) : tab === "sniper" ? (
+          <div className="mt-6 space-y-6">
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
+              <h2 className="text-base font-bold text-slate-900">
+                1. Link săn trực tiếp người đang than đắt trên Reddit &amp; Quora (Mở 1-click)
+              </h2>
+              <p className="mt-1 text-xs text-slate-600">
+                Đừng chờ kênh mới tự có view — hãy trả lời đúng câu hỏi của người đang muốn bỏ Mailchimp, Kajabi, ClickFunnels, Gumroad hôm nay!
+              </p>
+              <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                {[
+                  {
+                    label: "Reddit (7 ngày qua): Than Mailchimp đắt",
+                    href: "https://www.google.com/search?q=site:reddit.com+(%22mailchimp+expensive%22+OR+%22mailchimp+alternative%22+OR+%22leaving+mailchimp%22)&tbs=qdr:w",
+                  },
+                  {
+                    label: "Reddit (30 ngày qua): Tìm thay thế Kajabi / Teachable",
+                    href: "https://www.google.com/search?q=site:reddit.com+(%22kajabi+alternative%22+OR+%22kajabi+expensive%22+OR+%22teachable+alternative%22)&tbs=qdr:m",
+                  },
+                  {
+                    label: "Reddit (30 ngày qua): ClickFunnels vs Systeme.io",
+                    href: "https://www.google.com/search?q=site:reddit.com+(%22clickfunnels+alternative%22+OR+%22clickfunnels+vs+systeme%22)&tbs=qdr:m",
+                  },
+                  {
+                    label: "Reddit (30 ngày qua): Phí Gumroad 10% / Skool $99",
+                    href: "https://www.google.com/search?q=site:reddit.com+(%22gumroad+alternative%22+OR+%22skool+alternative%22)&tbs=qdr:m",
+                  },
+                  {
+                    label: "Quora: Câu hỏi thay thế Kajabi / ClickFunnels / Mailchimp",
+                    href: "https://www.google.com/search?q=site:quora.com+(%22cheapest+alternative+to+kajabi%22+OR+%22clickfunnels+vs+systeme%22)",
+                  },
+                  {
+                    label: "Mở Quiz 30 giây để chia sẻ cho người đang phân vân",
+                    href: `${baseUrl.replace(/\/+$/, "")}/quiz`,
+                  },
+                ].map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-800 transition hover:border-emerald-500 hover:text-emerald-700"
+                  >
+                    <span>{item.label}</span>
+                    <ExternalLink className="h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <h2 className="text-base font-bold text-slate-900">
+                2. Mẫu bình luận tự nhiên (Copy 1-click — tuyệt đối không dán link affiliate thô!)
+              </h2>
+              {[
+                {
+                  key: "sniper-mailchimp",
+                  title: "Trả lời người than Mailchimp tăng giá",
+                  body: `The big jump on Mailchimp hits right at 2,500–5,000 contacts because they also bill unsubscribed contacts if not archived.\n\nQuick 2027 math at 5,000 subs:\n• Mailchimp Standard: ~$100/mo ($1,200/yr)\n• Kit Creator: ~$79/mo (or Free up to 10k basic broadcasts)\n• Brevo: ~$39/mo (volume-based)\n• Systeme.io Startup: $17/mo ($204/yr) with unlimited sends + funnels/courses (Free up to 2,000 contacts)\n\nIf you want to plug in your exact list size, I built a free zero-signup slider here: ${baseUrl.replace(/\/+$/, "")}/calculators/email-pricing?subs=5000`,
+                },
+                {
+                  key: "sniper-kajabi",
+                  title: "Trả lời người hỏi Kajabi / Teachable / ClickFunnels quá đắt",
+                  body: `If you're under 5,000 contacts and don't specifically need Kajabi's native mobile app, paying $179/mo ($2,148/yr) eats a huge chunk of margin early on.\n\nA lean alternative a lot of solo creators use is Systeme.io — Free up to 2,000 contacts (1 course + 3 funnels + 0% fees) and $17/mo up to 5,000 contacts, saving ~$1,944/year.\n\nI put together a free 2027 side-by-side calculator + 5-step zero-downtime migration checklist here (no email gate): ${baseUrl.replace(/\/+$/, "")}/compare/kajabi-vs-systeme`,
+                },
+                {
+                  key: "sniper-quiz",
+                  title: "Trả lời người mới phân vân chọn nền tảng bán khóa học / sản phẩm số",
+                  body: `Depends a lot on your list size and whether you need courses/funnels or just a simple newsletter. I built a quick 30-second interactive quiz (zero signup, no email gate) that recommends the cheapest 2027 stack for your numbers: ${baseUrl.replace(/\/+$/, "")}/quiz`,
+                },
+              ].map((tpl) => (
+                <div key={tpl.key} className="rounded-2xl border border-stone-200 bg-stone-50 p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-sm font-bold text-slate-900">{tpl.title}</p>
+                    <button
+                      type="button"
+                      onClick={() => copyText(tpl.key, tpl.body)}
+                      className="inline-flex items-center gap-1 rounded-lg border border-stone-300 bg-white px-3 py-1 text-xs font-semibold text-slate-700 hover:border-emerald-500"
+                    >
+                      {copiedKey === tpl.key ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
+                      {copiedKey === tpl.key ? "Đã copy!" : "Copy mẫu trả lời"}
+                    </button>
+                  </div>
+                  <pre className="mt-2 whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-700">
+                    {tpl.body}
+                  </pre>
+                </div>
+              ))}
+            </div>
           </div>
         ) : (
           <div className="mt-6 space-y-8">

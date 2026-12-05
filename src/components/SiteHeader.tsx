@@ -44,6 +44,12 @@ export function SiteHeader({ siteName }: { siteName: string }) {
           >
             Compare
           </Link>
+          <Link
+            href="/quiz"
+            className="rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-700"
+          >
+            30s Quiz
+          </Link>
         </nav>
       </div>
     </header>

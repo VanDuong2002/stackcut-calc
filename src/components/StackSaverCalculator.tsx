@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Check, Copy, Sparkles, TrendingDown } from "lucide-react";
+import { Check, Copy, Download, Sparkles, TrendingDown } from "lucide-react";
 import {
   AUTOMATION_TOOL_OPTIONS,
   COURSE_TOOL_OPTIONS,
@@ -17,6 +17,7 @@ import {
   type FunnelToolId,
   type StackInput,
 } from "@/lib/pricing-engine";
+import { downloadAuditCardPng } from "@/lib/audit-card-canvas";
 import { trackEvent } from "@/lib/client-track";
 import { PartnerLinkButton } from "./PartnerLinkButton";
 
@@ -426,23 +427,58 @@ export function StackSaverCalculator({
               ) : null}
             </div>
 
-            <button
-              type="button"
-              onClick={handleCopyShareLink}
-              className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-slate-300 hover:bg-stone-100"
-            >
-              {copied ? (
-                <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
-                  Copied shareable report URL!
-                </>
-              ) : (
-                <>
-                  <Copy className="h-3.5 w-3.5" />
-                  Copy shareable link to this exact bill breakdown
-                </>
-              )}
-            </button>
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <button
+                type="button"
+                onClick={handleCopyShareLink}
+                className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-slate-300 hover:bg-stone-100"
+              >
+                {copied ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-emerald-600" />
+                    Copied shareable URL!
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3.5 w-3.5" />
+                    Copy shareable link
+                  </>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  downloadAuditCardPng(
+                    {
+                      badge: "2027 Creator Stack Cost Audit",
+                      headline: `Cut Your SaaS Bill by $${result.annualSavingsUsd.toLocaleString()}/Year`,
+                      contextLine: `${input.subscribers.toLocaleString()} contacts · ${input.coursesCount} courses · ${
+                        input.billing === "annual" ? "Annual billing" : "Monthly billing"
+                      }`,
+                      currentLabel: `Current Stack (${result.currentLineItems.length} tools)`,
+                      currentMonthlyUsd: result.currentMonthlyUsd,
+                      winnerLabel: `Systeme.io ${result.recommendedSystemePlan}${
+                        result.recommendedAutomationName ? " + Make" : ""
+                      }`,
+                      winnerMonthlyUsd: result.recommendedMonthlyUsd,
+                      annualSavingsUsd: result.annualSavingsUsd,
+                      threeYearSavingsUsd: result.threeYearSavingsUsd,
+                      savingsPercent: result.savingsPercent,
+                      footerUrl: "stackcut-calc.vercel.app/calculators/stack-saver",
+                    },
+                    `stackcut-audit-save-${result.annualSavingsUsd}.png`
+                  );
+                  trackEvent("audit_card_downloaded", {
+                    calculator: "stack-saver",
+                    annual_savings_usd: result.annualSavingsUsd,
+                  });
+                }}
+                className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50/70 px-3 py-2 text-xs font-semibold text-emerald-800 transition hover:border-emerald-400 hover:bg-emerald-100/70"
+              >
+                <Download className="h-3.5 w-3.5" />
+                Download Audit Card (PNG)
+              </button>
+            </div>
 
             <p className="text-center text-[11px] text-slate-500">
               Affiliate disclosure: We may earn a commission if you upgrade, at $0 extra cost to you.
